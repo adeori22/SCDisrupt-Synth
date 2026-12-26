@@ -1,0 +1,7 @@
+PASS 01_data_integrity
+PASS 02_disruption_source_fusion
+PASS 03_inventory_decision
+PASS 04_traceability_limitations
+PASS 05_governance_review_protocol
+PASS 06_retail_forecasting
+PASS 07_operations_and_review

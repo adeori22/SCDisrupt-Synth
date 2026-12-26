@@ -1,0 +1,6 @@
+{
+  "test_shipments": 60,
+  "injected_faults": 17,
+  "correct": 60,
+  "full_rewrite_passes_consistency_check": true
+}

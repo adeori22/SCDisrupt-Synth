@@ -1,0 +1,61 @@
+shipment_id,label,flag,reason,fault_type
+SHIP-00341,1,1,previous hash mismatch,previous_hash_change
+SHIP-00342,0,0,consistent chain (not authenticity),none
+SHIP-00343,0,0,consistent chain (not authenticity),none
+SHIP-00344,0,0,consistent chain (not authenticity),none
+SHIP-00345,0,0,consistent chain (not authenticity),none
+SHIP-00346,0,0,consistent chain (not authenticity),none
+SHIP-00347,0,0,consistent chain (not authenticity),none
+SHIP-00348,0,0,consistent chain (not authenticity),none
+SHIP-00349,0,0,consistent chain (not authenticity),none
+SHIP-00350,1,1,previous hash mismatch,previous_hash_change
+SHIP-00351,0,0,consistent chain (not authenticity),none
+SHIP-00352,0,0,consistent chain (not authenticity),none
+SHIP-00353,0,0,consistent chain (not authenticity),none
+SHIP-00354,0,0,consistent chain (not authenticity),none
+SHIP-00355,0,0,consistent chain (not authenticity),none
+SHIP-00356,0,0,consistent chain (not authenticity),none
+SHIP-00357,0,0,consistent chain (not authenticity),none
+SHIP-00358,0,0,consistent chain (not authenticity),none
+SHIP-00359,1,1,payload hash mismatch,payload_change
+SHIP-00360,0,0,consistent chain (not authenticity),none
+SHIP-00361,1,1,previous hash mismatch,previous_hash_change
+SHIP-00362,0,0,consistent chain (not authenticity),none
+SHIP-00363,0,0,consistent chain (not authenticity),none
+SHIP-00364,1,1,payload hash mismatch,payload_change
+SHIP-00365,0,0,consistent chain (not authenticity),none
+SHIP-00366,1,1,sequence mismatch,missing_event
+SHIP-00367,1,1,previous hash mismatch,previous_hash_change
+SHIP-00368,0,0,consistent chain (not authenticity),none
+SHIP-00369,0,0,consistent chain (not authenticity),none
+SHIP-00370,0,0,consistent chain (not authenticity),none
+SHIP-00371,0,0,consistent chain (not authenticity),none
+SHIP-00372,0,0,consistent chain (not authenticity),none
+SHIP-00373,0,0,consistent chain (not authenticity),none
+SHIP-00374,1,1,sequence mismatch,missing_event
+SHIP-00375,0,0,consistent chain (not authenticity),none
+SHIP-00376,1,1,payload hash mismatch,payload_change
+SHIP-00377,1,1,sequence mismatch,missing_event
+SHIP-00378,1,1,payload hash mismatch,payload_change
+SHIP-00379,0,0,consistent chain (not authenticity),none
+SHIP-00380,0,0,consistent chain (not authenticity),none
+SHIP-00381,0,0,consistent chain (not authenticity),none
+SHIP-00382,1,1,payload hash mismatch,payload_change
+SHIP-00383,0,0,consistent chain (not authenticity),none
+SHIP-00384,0,0,consistent chain (not authenticity),none
+SHIP-00385,0,0,consistent chain (not authenticity),none
+SHIP-00386,0,0,consistent chain (not authenticity),none
+SHIP-00387,1,1,previous hash mismatch,previous_hash_change
+SHIP-00388,0,0,consistent chain (not authenticity),none
+SHIP-00389,0,0,consistent chain (not authenticity),none
+SHIP-00390,1,1,previous hash mismatch,previous_hash_change
+SHIP-00391,0,0,consistent chain (not authenticity),none
+SHIP-00392,0,0,consistent chain (not authenticity),none
+SHIP-00393,0,0,consistent chain (not authenticity),none
+SHIP-00394,0,0,consistent chain (not authenticity),none
+SHIP-00395,1,1,previous hash mismatch,previous_hash_change
+SHIP-00396,1,1,previous hash mismatch,previous_hash_change
+SHIP-00397,1,1,payload hash mismatch,payload_change
+SHIP-00398,0,0,consistent chain (not authenticity),none
+SHIP-00399,0,0,consistent chain (not authenticity),none
+SHIP-00400,0,0,consistent chain (not authenticity),none

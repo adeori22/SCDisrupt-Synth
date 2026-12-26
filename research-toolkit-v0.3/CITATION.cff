@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the earlier dataset separately when used; identify this exploratory extension by its exact commit. Confirm authorship and reuse terms with the repository maintainer."
+title: "Independent research toolkit: supply-chain intelligence and digital trust"
+version: "0.3.0"
+type: software
+date-released: "2026-12-26"
+authors:
+  - name: "SCDisrupt-Synth repository project"
+repository-code: "https://github.com/adeori22/SCDisrupt-Synth"
+abstract: "AI-assisted exploratory research utilities and synthetic-data diagnostics; not a peer-reviewed publication or independent validation."

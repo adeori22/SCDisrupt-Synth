@@ -1,0 +1,14 @@
+# Exploratory experiment protocol
+**Design status:** test sets already inspected; this is not preregistered confirmatory evidence.
+1. Keep a stable copy of v0.2 data and hash manifest. Review feature availability before fit; group all source rows into windows and shipment rows into chains.
+2. Fit preprocessing and models on training partition only. In classification, select balanced-accuracy thresholds on validation using a predefined 0.05–0.95 grid. Show threshold, prevalence, AP, ROC AUC, balanced accuracy, F1, Brier score and 10-bin ECE. ECE is a finite-sample descriptive calibration diagnostic, not evidence of guaranteed calibration.
+3. Compare text-only, numeric-only, fusion, individual sources and prior. Fusion combines text TF-IDF with standardized numeric predictors. No transformer or BERT model is implemented here. The source text's lexicon can overlap across splits, despite wording separation.
+4. Evaluate inventory under held-out supplier groups and shifted congestion. Cost is purchase + shortage + holding; report mean order, excess, shortage and stockout rate. Model uses observed forecasting features, costs only for conditional quantile decision, and realized demand only for outcomes. The conditional quantile and buffer policies are held fixed when re-evaluating alternative cost assumptions; this measures sensitivity, not reoptimization.
+5. Paired AP delta uses window resampling; inventory cost delta uses supplier-group resampling. The intervals are percentile bootstrap diagnostics conditional on fitted models and the single inspected synthetic dataset; do not treat them as confirmatory confidence guarantees or adjust the study until positive.
+6. Evaluate real observed sales using a separately authorized external dataset and chronological rolling forecasts. Observed sales are not unconstrained demand. Report returns filtering, missing dates, volume weighting and excluded items. No observed dataset is included in this release.
+7. Independent evaluation: lock fresh unseen seeds or data, preregister hypotheses, comparison policies and evaluation criteria, and obtain appropriate research ethics review/consent when necessary. Preserve failed experiments, not just favorable outcomes.
+## Proposed independent success metrics
+- Reproduction: dataset hashes, same environment, matching tables within numeric tolerance.
+- Disruption: improvement in AP and calibration over predeclared prior/numeric/text baselines on fresh held-out windows; report source ablation and uncertainty interval.
+- Inventory: lower average cost vs the strongest fixed baseline with paired uncertainty interval and acceptable service/excess trade-off under predeclared cost regimes.
+- Governance: independent complete response records, rule-level reasons, missing conditions and inter-reviewer disagreement; do not use agreement as proof of correctness.

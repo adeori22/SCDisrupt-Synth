@@ -1,0 +1,5 @@
+           method  test_rows      mae     wape
+             lag1         27 3.111111 1.105263
+             lag7         27 3.481481 1.236842
+            mean7         27 2.243386 0.796992
+gradient boosting         27 0.813704 0.289079

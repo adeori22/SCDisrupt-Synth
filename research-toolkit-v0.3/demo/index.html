@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Research toolkit | Scenario lab</title>
+<style>
+[hidden]{display:none!important}:root{font-family:system-ui,-apple-system,sans-serif;color:#193448;background:#f4f7f8;line-height:1.5}body{margin:0}main{max-width:1050px;margin:auto;padding:32px 20px 60px}h1{font-size:2rem;letter-spacing:-.04em;margin:0}h2{font-size:1.35rem;margin:0 0 10px}p{margin:6px 0 12px}.sub{color:#456474}.card{background:#fff;border:1px solid #d8e3e7;border-radius:14px;padding:22px;margin-top:20px;box-shadow:0 3px 14px #1b344a08}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}label{font-size:.88rem;font-weight:650;display:flex;flex-direction:column;gap:5px}input,select,textarea{font:inherit;border:1px solid #b5c8d0;border-radius:7px;padding:8px;color:#183848;background:#fff;min-width:0}textarea{min-height:75px}.output{background:#eff6f3;padding:14px;border-radius:9px;display:flex;gap:18px;flex-wrap:wrap;margin:14px 0}.metric strong{font-size:1.55rem;display:block;color:#166850}.metric span{font-size:.8rem;color:#456474}table{border-collapse:collapse;width:100%;font-size:.9rem;text-align:left}td,th{padding:8px;border-bottom:1px solid #e1e9eb}.scroll{overflow:auto}.bar{height:18px;background:#5585a0;border-radius:3px;min-width:2px}.bar.best{background:#16806c}button{font:inherit;border:0;border-radius:8px;padding:10px 15px;background:#166850;color:white;font-weight:650;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d79c42;outline-offset:3px}.error{color:#a02424;font-weight:650}.hint{font-size:.83rem;color:#456474}.wide{grid-column:1/-1}.chart{height:140px;display:flex;align-items:flex-end;gap:2px;border-bottom:1px solid #ccd9dd;padding:12px 0 0}.chart div{flex:1;background:#759bab;min-height:2px}.chart .best{background:#169076}.chart-wrap{overflow:auto}.chart-label{display:flex;justify-content:space-between;font-size:.78rem;color:#456474}footer{color:#456474;font-size:.85rem;margin-top:18px}
+</style></head><body><main>
+<h1>Research scenario lab</h1><p class="sub">Independent exploratory tools for cost-sensitive inventory and governance review</p>
+<section class="card"><h2>Inventory decision explorer</h2><p>Three equally weighted fictional demand scenarios. Compare feasible order quantities under purchase, holding and shortage costs.</p>
+<div class="grid" id="inventory-fields">
+<label>Available stock (units)<input id="stock" type="number" min="0" max="500" step="1" value="45"></label><label>Order capacity (units)<input id="cap" type="number" min="0" max="500" step="1" value="40"></label>
+<label>Low demand<input id="low" type="number" min="0" max="1000" step="1" value="40"></label><label>Medium demand<input id="mid" type="number" min="0" max="1000" step="1" value="65"></label><label>High demand<input id="high" type="number" min="0" max="1000" step="1" value="90"></label>
+<label>Purchase cost / unit<input id="cost" type="number" min="0" max="1000" step=".1" value="1"></label><label>Holding cost / unit<input id="hold" type="number" min="0" max="1000" step=".1" value="2"></label><label>Shortage penalty / unit<input id="short" type="number" min="0" max="1000" step=".1" value="8"></label>
+</div><p id="cost-error" class="error" role="alert"></p>
+<div class="output" id="outputs" aria-live="polite"><div class="metric"><span>Lowest expected cost order</span><strong id="bestq"></strong></div><div class="metric"><span>Expected cost (fictional units)</span><strong id="bestcost"></strong></div><div class="metric"><span>Expected shortage (units)</span><strong id="bestshort"></strong></div></div>
+<div class="chart-wrap"><div id="chart" class="chart" aria-label="Expected cost by order quantity"></div><div class="chart-label"><span>Order 0 units</span><span id="cap-label"></span></div></div>
+<div class="scroll"><table><thead><tr><th>Policy</th><th>Order</th><th>Mean cost</th><th>Mean shortage</th><th>Mean excess</th></tr></thead><tbody id="policies"></tbody></table></div><p class="hint">Assumes immediate replenishment and three user-supplied equal-weight scenarios. No forecasting or real-world cost claim.</p></section>
+<section class="card"><h2>Governance review worksheet</h2><p>Record your own independent assessment after consulting the authorized frozen specification. This page does not infer an action tier or implement the COAIGF rules.</p>
+<form id="review"><div class="grid">
+<label>Fictional scenario ID<input name="scenario_id" required value="GOV-0000"></label>
+<label>Anonymous reviewer code<input name="reviewer_id" required placeholder="Reviewer code"></label>
+<label>Authorized specification version<input name="specification_version" required placeholder="Exact version"></label>
+<label>Reviewer-selected tier<select name="response_tier" required><option value="">Select only after review</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select></label>
+<label>Rule IDs<input name="rule_ids" required placeholder="Space-separated authorized rule IDs"></label>
+<label>Decision authority<input name="authority" required placeholder="Reviewer determination"></label>
+<label class="wide">Rationale<textarea name="rationale" required></textarea></label><label class="wide">Uncertainty and limitations<textarea name="uncertainty_note" required></textarea></label>
+</div><p class="hint">Export locally. Do not put real reviewer identities, confidential records, or unpublished rules on public GitHub without consent.</p><button type="submit">Export review record (JSON)</button><p id="review-status" role="status"></p></form>
+</section><footer>Version 0.3 · AI-assisted exploratory implementation · No independent validation or actual usage asserted.</footer></main>
+<script>
+const fields=['stock','cap','low','mid','high','cost','hold','short'];
+function el(id){return document.getElementById(id)}
+function money(v){return v.toFixed(2)}
+function render(){
+ const x=Object.fromEntries(fields.map(k=>[k,Number(el(k).value)]));
+ if(fields.some(k=>el(k).value.trim()===''||!el(k).checkValidity())||x.low>x.mid||x.mid>x.high){el('cost-error').textContent='Enter nonnegative values within each range and ordered demand scenarios (low ≤ medium ≤ high).';el('outputs').hidden=true;el('chart').replaceChildren();el('policies').replaceChildren();return}
+ el('cost-error').textContent='';el('outputs').hidden=false;
+ function score(q){let costs=0,short=0,excess=0;for(let d of [x.low,x.mid,x.high]){let s=Math.max(0,d-x.stock-q),e=Math.max(0,x.stock+q-d);short+=s;excess+=e;costs+=x.cost*q+x.hold*e+x.short*s}return {q,c:costs/3,s:short/3,e:excess/3}}
+ const scores=Array.from({length:x.cap+1},(_,q)=>score(q));const best=scores.reduce((a,b)=>b.c<a.c?b:a);
+ el('bestq').textContent=best.q;el('bestcost').textContent=money(best.c);el('bestshort').textContent=money(best.s);el('cap-label').textContent='Order '+x.cap+' units';
+ const chart=el('chart');chart.replaceChildren();const max=Math.max(1,...scores.map(s=>s.c));for(let s of scores){const col=document.createElement('div');col.style.height=(100*s.c/max)+'%';col.title=s.q+' units · '+money(s.c);if(s.q===best.q)col.className='best';chart.append(col)}
+ const pol=[['No order',score(0)],['Middle demand',score(Math.max(0,Math.min(x.cap,x.mid-x.stock)))],['Minimum modeled cost',best]];
+ const tbody=el('policies');tbody.replaceChildren();for(let [name,s] of pol){const tr=document.createElement('tr');for(let value of [name,s.q,money(s.c),money(s.s),money(s.e)]){const td=document.createElement('td');td.textContent=value;tr.append(td)}tbody.append(tr)}
+}
+fields.forEach(id=>el(id).addEventListener('input',render));render();
+el('review').addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));if(Object.values(data).some(v=>!v.trim())){el('review-status').textContent='All fields are required.';return}const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='governance_review.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),0);el('review-status').textContent='Record exported locally. No information was transmitted.'});
+</script></body></html>
