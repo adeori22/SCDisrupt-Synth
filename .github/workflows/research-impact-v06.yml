@@ -1,0 +1,30 @@
+name: Research impact lab v0.6
+on:
+  pull_request:
+    paths: ['research-impact-lab-v0.6/**','.github/workflows/research-impact-v06.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - working-directory: research-impact-lab-v0.6
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests -v
+          python run_impact.py --bike data/uci-bike-day.csv --output /tmp/reproduced
+          for file in mobility_forecasts.csv mobility_paired_intervals.csv capacity_proxy_costs.csv witness_quorum.csv; do
+            python ../research-validation-v0.4/compare_results.py "results/$file" "/tmp/reproduced/$file"
+          done
+          cp results/adaptive_followup.csv /tmp/adaptive_expected.csv
+          python run_adaptive.py
+          python ../research-validation-v0.4/compare_results.py /tmp/adaptive_expected.csv results/adaptive_followup.csv
+          python verify_bundle.py --bundle examples/demo_bundle.json --trust examples/demo_trust.json

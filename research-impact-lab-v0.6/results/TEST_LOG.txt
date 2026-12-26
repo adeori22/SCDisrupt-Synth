@@ -1,0 +1,17 @@
+test_adaptive_past_only (test_impact.TestImpact.test_adaptive_past_only) ... ok
+test_bootstrap_constant (test_impact.TestImpact.test_bootstrap_constant) ... ok
+test_bundle_verifier (test_impact.TestImpact.test_bundle_verifier) ... ok
+test_checksum_refusal (test_impact.TestImpact.test_checksum_refusal) ... ok
+test_committed_demo (test_impact.TestImpact.test_committed_demo) ... ok
+test_no_future_features (test_impact.TestImpact.test_no_future_features) ... ok
+test_no_leakage_columns (test_impact.TestImpact.test_no_leakage_columns) ... ok
+test_observed_analysis (test_impact.TestImpact.test_observed_analysis) ... ok
+test_observed_integrity (test_impact.TestImpact.test_observed_integrity) ... ok
+test_roster_alias_rejected (test_impact.TestImpact.test_roster_alias_rejected) ... ok
+test_witness_cases (test_impact.TestImpact.test_witness_cases) ... ok
+test_witness_rollback (test_impact.TestImpact.test_witness_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.817s
+
+OK

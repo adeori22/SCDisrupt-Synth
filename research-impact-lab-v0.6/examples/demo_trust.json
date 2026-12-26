@@ -1,0 +1,11 @@
+{
+  "log_id": "fictional-demo-v06",
+  "threshold": 3,
+  "primary": "21ec260db4885ae48f90f79765fb6d875e5de8fc0ec5250b715449f6f7edf39e",
+  "witness_roster": {
+    "A": "294b76c45a8b86f055c5755838b825cfaeba363b4b88d65ac9d4eafcb96ced74",
+    "B": "af1e32294cb1587334f2e9669116e6e5fa8c0b8192cfbdf308c7ab31c52fd575",
+    "C": "e356e59e39b92bc768afc2efd7a8f36fa59d8bf87c0ed19fab1535297a2eb352",
+    "D": "b2b0af63ed2adfa67493d925824c8924598cf13b9c0588084788c4db78a4da5f"
+  }
+}

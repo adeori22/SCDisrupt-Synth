@@ -1,0 +1,8 @@
+dataset,method,train_n,test_n,test_pos,accuracy,balanced_accuracy,f1,average_precision,roc_auc
+ai_operations_sla.csv,prior-only,1680,360,164,0.5444,0.5,0.0,0.4556,0.5
+ai_operations_sla.csv,logistic (observation-time features),1680,360,164,0.7861,0.7822,0.7586,0.8295,0.8541
+supply_chain_delivery_risk.csv,prior-only,1680,360,131,0.6361,0.5,0.0,0.3639,0.5
+supply_chain_delivery_risk.csv,logistic (observation-time features),1680,360,131,0.7083,0.6629,0.5532,0.6528,0.7471
+SCDisrupt-Synth,prior-only,455,84,14,0.8333,0.5,0.0,0.1667,0.5
+SCDisrupt-Synth,text-only TF-IDF logistic,455,84,14,1.0,1.0,1.0,1.0,1.0
+SCDisrupt-Synth,synthetic signal-score proxy (diagnostic only),455,84,14,1.0,1.0,1.0,1.0,1.0

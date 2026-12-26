@@ -1,0 +1,193 @@
+scenario_id,asset_context,event_type,event_consequence,evidence_quality,model_uncertainty,reversibility,scope,jurisdiction_status,adversarial_suspicion,policy_authority_confirmed,reviewer_response_tier,reviewer_rationale,adjudication_status
+GOV-0000,custodian,policy dispute,high,strong,high,partially reversible,protocol,uncertain,elevated,unclear,,,unadjudicated
+GOV-0001,custodian,provenance inconsistency,low,strong,moderate,irreversible,protocol,uncertain,none,unclear,,,unadjudicated
+GOV-0002,protocol,suspected manipulation,low,substantial,high,reversible,asset,conflict,elevated,unclear,,,unadjudicated
+GOV-0003,custodian,provenance inconsistency,moderate,insufficient,moderate,reversible,wallet cluster,identified,high,yes,,,unadjudicated
+GOV-0004,DAO,provenance inconsistency,high,limited,high,reversible,marketplace,uncertain,high,no,,,unadjudicated
+GOV-0005,protocol,suspected manipulation,moderate,substantial,low,reversible,wallet cluster,identified,high,no,,,unadjudicated
+GOV-0006,protocol,detector disagreement,high,limited,moderate,irreversible,asset,uncertain,none,unclear,,,unadjudicated
+GOV-0007,custodian,suspected manipulation,high,substantial,high,reversible,asset,identified,high,no,,,unadjudicated
+GOV-0008,custodian,suspected manipulation,moderate,strong,moderate,partially reversible,protocol,conflict,high,yes,,,unadjudicated
+GOV-0009,custodian,provenance inconsistency,high,substantial,high,partially reversible,wallet cluster,identified,high,no,,,unadjudicated
+GOV-0010,custodian,detector disagreement,low,insufficient,moderate,reversible,protocol,conflict,none,unclear,,,unadjudicated
+GOV-0011,custodian,suspected manipulation,high,limited,low,reversible,asset,uncertain,none,no,,,unadjudicated
+GOV-0012,marketplace,suspected manipulation,low,substantial,moderate,reversible,marketplace,identified,high,no,,,unadjudicated
+GOV-0013,custodian,suspected manipulation,low,insufficient,moderate,reversible,protocol,conflict,none,yes,,,unadjudicated
+GOV-0014,DAO,policy dispute,high,limited,moderate,irreversible,asset,identified,high,unclear,,,unadjudicated
+GOV-0015,DAO,policy dispute,moderate,limited,low,reversible,asset,uncertain,elevated,unclear,,,unadjudicated
+GOV-0016,protocol,suspected manipulation,moderate,limited,low,irreversible,asset,conflict,high,no,,,unadjudicated
+GOV-0017,marketplace,suspected manipulation,high,limited,low,partially reversible,wallet cluster,uncertain,elevated,yes,,,unadjudicated
+GOV-0018,protocol,provenance inconsistency,high,insufficient,low,irreversible,wallet cluster,uncertain,none,yes,,,unadjudicated
+GOV-0019,DAO,suspected manipulation,moderate,limited,high,partially reversible,marketplace,uncertain,none,unclear,,,unadjudicated
+GOV-0020,custodian,provenance inconsistency,moderate,insufficient,low,partially reversible,asset,conflict,high,yes,,,unadjudicated
+GOV-0021,protocol,provenance inconsistency,low,strong,low,irreversible,wallet cluster,uncertain,elevated,unclear,,,unadjudicated
+GOV-0022,custodian,detector disagreement,high,limited,moderate,partially reversible,protocol,conflict,elevated,yes,,,unadjudicated
+GOV-0023,custodian,detector disagreement,moderate,limited,moderate,reversible,wallet cluster,identified,elevated,no,,,unadjudicated
+GOV-0024,protocol,suspected manipulation,low,limited,moderate,reversible,asset,conflict,high,yes,,,unadjudicated
+GOV-0025,protocol,policy dispute,low,substantial,moderate,partially reversible,protocol,identified,high,unclear,,,unadjudicated
+GOV-0026,protocol,policy dispute,low,substantial,low,partially reversible,wallet cluster,identified,none,no,,,unadjudicated
+GOV-0027,DAO,policy dispute,low,strong,moderate,reversible,asset,identified,elevated,unclear,,,unadjudicated
+GOV-0028,marketplace,detector disagreement,low,strong,moderate,irreversible,wallet cluster,uncertain,elevated,no,,,unadjudicated
+GOV-0029,marketplace,policy dispute,low,substantial,low,irreversible,protocol,identified,none,yes,,,unadjudicated
+GOV-0030,custodian,suspected manipulation,low,limited,low,irreversible,protocol,conflict,elevated,no,,,unadjudicated
+GOV-0031,marketplace,suspected manipulation,low,substantial,high,partially reversible,marketplace,uncertain,high,yes,,,unadjudicated
+GOV-0032,custodian,provenance inconsistency,moderate,insufficient,low,partially reversible,protocol,uncertain,elevated,no,,,unadjudicated
+GOV-0033,protocol,provenance inconsistency,high,substantial,high,reversible,protocol,identified,none,no,,,unadjudicated
+GOV-0034,DAO,provenance inconsistency,moderate,limited,high,irreversible,protocol,conflict,elevated,yes,,,unadjudicated
+GOV-0035,DAO,policy dispute,moderate,substantial,high,irreversible,asset,identified,elevated,unclear,,,unadjudicated
+GOV-0036,protocol,suspected manipulation,low,substantial,low,irreversible,marketplace,identified,none,unclear,,,unadjudicated
+GOV-0037,marketplace,provenance inconsistency,high,insufficient,moderate,reversible,marketplace,conflict,high,yes,,,unadjudicated
+GOV-0038,custodian,suspected manipulation,high,insufficient,low,reversible,marketplace,identified,none,yes,,,unadjudicated
+GOV-0039,custodian,policy dispute,high,substantial,low,partially reversible,marketplace,conflict,elevated,no,,,unadjudicated
+GOV-0040,custodian,provenance inconsistency,low,strong,high,partially reversible,marketplace,uncertain,elevated,yes,,,unadjudicated
+GOV-0041,protocol,provenance inconsistency,high,strong,low,reversible,marketplace,identified,none,unclear,,,unadjudicated
+GOV-0042,custodian,policy dispute,moderate,insufficient,moderate,reversible,protocol,uncertain,elevated,no,,,unadjudicated
+GOV-0043,DAO,policy dispute,high,substantial,moderate,irreversible,wallet cluster,conflict,none,no,,,unadjudicated
+GOV-0044,marketplace,detector disagreement,low,strong,high,irreversible,wallet cluster,uncertain,high,no,,,unadjudicated
+GOV-0045,protocol,provenance inconsistency,high,strong,moderate,reversible,asset,conflict,none,yes,,,unadjudicated
+GOV-0046,protocol,detector disagreement,moderate,insufficient,low,irreversible,wallet cluster,identified,elevated,yes,,,unadjudicated
+GOV-0047,protocol,policy dispute,high,limited,low,reversible,wallet cluster,identified,elevated,yes,,,unadjudicated
+GOV-0048,custodian,suspected manipulation,high,insufficient,low,reversible,protocol,conflict,elevated,no,,,unadjudicated
+GOV-0049,custodian,detector disagreement,moderate,substantial,moderate,reversible,marketplace,conflict,elevated,no,,,unadjudicated
+GOV-0050,custodian,detector disagreement,low,limited,moderate,reversible,protocol,uncertain,none,no,,,unadjudicated
+GOV-0051,protocol,policy dispute,high,limited,low,irreversible,protocol,uncertain,none,unclear,,,unadjudicated
+GOV-0052,marketplace,suspected manipulation,high,limited,high,reversible,marketplace,conflict,elevated,yes,,,unadjudicated
+GOV-0053,protocol,provenance inconsistency,low,insufficient,low,irreversible,marketplace,identified,elevated,yes,,,unadjudicated
+GOV-0054,custodian,provenance inconsistency,low,limited,moderate,irreversible,asset,identified,elevated,yes,,,unadjudicated
+GOV-0055,DAO,provenance inconsistency,high,insufficient,low,irreversible,protocol,conflict,none,no,,,unadjudicated
+GOV-0056,protocol,provenance inconsistency,low,strong,high,irreversible,wallet cluster,conflict,elevated,unclear,,,unadjudicated
+GOV-0057,custodian,provenance inconsistency,moderate,strong,low,partially reversible,marketplace,uncertain,none,no,,,unadjudicated
+GOV-0058,custodian,suspected manipulation,low,substantial,high,partially reversible,wallet cluster,identified,none,yes,,,unadjudicated
+GOV-0059,DAO,detector disagreement,low,substantial,low,reversible,wallet cluster,conflict,high,unclear,,,unadjudicated
+GOV-0060,custodian,provenance inconsistency,moderate,limited,high,reversible,asset,conflict,high,yes,,,unadjudicated
+GOV-0061,custodian,detector disagreement,high,substantial,high,partially reversible,asset,identified,high,unclear,,,unadjudicated
+GOV-0062,marketplace,policy dispute,moderate,substantial,high,partially reversible,asset,uncertain,high,unclear,,,unadjudicated
+GOV-0063,protocol,detector disagreement,high,insufficient,high,reversible,marketplace,uncertain,high,no,,,unadjudicated
+GOV-0064,marketplace,policy dispute,high,strong,low,irreversible,marketplace,identified,elevated,yes,,,unadjudicated
+GOV-0065,custodian,suspected manipulation,low,substantial,low,partially reversible,marketplace,conflict,elevated,no,,,unadjudicated
+GOV-0066,custodian,detector disagreement,moderate,strong,moderate,reversible,wallet cluster,uncertain,high,no,,,unadjudicated
+GOV-0067,protocol,provenance inconsistency,low,limited,low,irreversible,wallet cluster,identified,elevated,unclear,,,unadjudicated
+GOV-0068,protocol,detector disagreement,high,insufficient,low,partially reversible,asset,conflict,high,yes,,,unadjudicated
+GOV-0069,protocol,policy dispute,moderate,strong,high,reversible,protocol,uncertain,none,yes,,,unadjudicated
+GOV-0070,marketplace,detector disagreement,low,insufficient,high,partially reversible,wallet cluster,identified,high,yes,,,unadjudicated
+GOV-0071,DAO,policy dispute,high,substantial,high,partially reversible,protocol,uncertain,elevated,yes,,,unadjudicated
+GOV-0072,DAO,suspected manipulation,high,strong,high,reversible,asset,identified,high,yes,,,unadjudicated
+GOV-0073,custodian,suspected manipulation,low,insufficient,moderate,irreversible,asset,uncertain,none,no,,,unadjudicated
+GOV-0074,protocol,policy dispute,low,substantial,moderate,irreversible,asset,identified,high,yes,,,unadjudicated
+GOV-0075,marketplace,provenance inconsistency,high,strong,low,irreversible,wallet cluster,conflict,high,no,,,unadjudicated
+GOV-0076,custodian,detector disagreement,high,insufficient,high,partially reversible,wallet cluster,conflict,elevated,yes,,,unadjudicated
+GOV-0077,DAO,policy dispute,high,substantial,moderate,partially reversible,marketplace,conflict,none,unclear,,,unadjudicated
+GOV-0078,DAO,detector disagreement,high,insufficient,high,partially reversible,marketplace,identified,none,unclear,,,unadjudicated
+GOV-0079,custodian,detector disagreement,low,strong,high,reversible,asset,identified,elevated,no,,,unadjudicated
+GOV-0080,custodian,detector disagreement,high,limited,moderate,irreversible,marketplace,identified,elevated,unclear,,,unadjudicated
+GOV-0081,marketplace,suspected manipulation,moderate,substantial,moderate,partially reversible,marketplace,identified,high,unclear,,,unadjudicated
+GOV-0082,protocol,policy dispute,low,strong,high,partially reversible,protocol,uncertain,none,no,,,unadjudicated
+GOV-0083,marketplace,suspected manipulation,low,strong,low,irreversible,marketplace,uncertain,high,no,,,unadjudicated
+GOV-0084,DAO,detector disagreement,high,strong,moderate,reversible,marketplace,conflict,high,no,,,unadjudicated
+GOV-0085,protocol,suspected manipulation,high,substantial,moderate,reversible,protocol,uncertain,none,yes,,,unadjudicated
+GOV-0086,protocol,policy dispute,low,limited,moderate,reversible,asset,identified,none,unclear,,,unadjudicated
+GOV-0087,DAO,provenance inconsistency,low,insufficient,high,reversible,marketplace,identified,high,no,,,unadjudicated
+GOV-0088,DAO,suspected manipulation,high,strong,low,partially reversible,protocol,conflict,high,no,,,unadjudicated
+GOV-0089,custodian,suspected manipulation,moderate,insufficient,moderate,reversible,asset,identified,elevated,no,,,unadjudicated
+GOV-0090,custodian,detector disagreement,high,limited,low,partially reversible,protocol,uncertain,elevated,unclear,,,unadjudicated
+GOV-0091,marketplace,detector disagreement,high,insufficient,moderate,partially reversible,marketplace,conflict,none,unclear,,,unadjudicated
+GOV-0092,DAO,policy dispute,moderate,strong,high,reversible,marketplace,conflict,high,no,,,unadjudicated
+GOV-0093,marketplace,policy dispute,low,substantial,high,irreversible,protocol,conflict,none,unclear,,,unadjudicated
+GOV-0094,protocol,detector disagreement,moderate,limited,high,reversible,marketplace,identified,high,yes,,,unadjudicated
+GOV-0095,DAO,detector disagreement,moderate,substantial,moderate,irreversible,protocol,uncertain,none,unclear,,,unadjudicated
+GOV-0096,custodian,detector disagreement,low,strong,low,reversible,protocol,uncertain,none,yes,,,unadjudicated
+GOV-0097,custodian,detector disagreement,high,substantial,moderate,partially reversible,asset,uncertain,none,no,,,unadjudicated
+GOV-0098,DAO,policy dispute,moderate,strong,moderate,partially reversible,marketplace,conflict,none,yes,,,unadjudicated
+GOV-0099,custodian,policy dispute,low,limited,low,reversible,wallet cluster,uncertain,none,unclear,,,unadjudicated
+GOV-0100,custodian,policy dispute,moderate,strong,high,reversible,asset,conflict,none,yes,,,unadjudicated
+GOV-0101,protocol,detector disagreement,moderate,substantial,moderate,irreversible,marketplace,conflict,none,no,,,unadjudicated
+GOV-0102,marketplace,provenance inconsistency,moderate,insufficient,high,partially reversible,marketplace,uncertain,none,unclear,,,unadjudicated
+GOV-0103,marketplace,policy dispute,high,insufficient,moderate,irreversible,asset,uncertain,none,yes,,,unadjudicated
+GOV-0104,marketplace,suspected manipulation,high,limited,low,reversible,asset,uncertain,none,yes,,,unadjudicated
+GOV-0105,custodian,provenance inconsistency,moderate,insufficient,moderate,irreversible,marketplace,identified,elevated,yes,,,unadjudicated
+GOV-0106,DAO,policy dispute,moderate,insufficient,high,partially reversible,protocol,conflict,none,no,,,unadjudicated
+GOV-0107,custodian,policy dispute,low,insufficient,low,partially reversible,marketplace,conflict,none,no,,,unadjudicated
+GOV-0108,marketplace,detector disagreement,moderate,limited,moderate,irreversible,protocol,conflict,high,yes,,,unadjudicated
+GOV-0109,protocol,suspected manipulation,moderate,insufficient,low,partially reversible,protocol,conflict,elevated,unclear,,,unadjudicated
+GOV-0110,marketplace,detector disagreement,high,substantial,high,reversible,protocol,conflict,high,yes,,,unadjudicated
+GOV-0111,custodian,suspected manipulation,low,insufficient,high,partially reversible,wallet cluster,uncertain,elevated,unclear,,,unadjudicated
+GOV-0112,DAO,suspected manipulation,low,substantial,low,irreversible,wallet cluster,conflict,none,no,,,unadjudicated
+GOV-0113,custodian,detector disagreement,low,limited,moderate,partially reversible,marketplace,conflict,high,no,,,unadjudicated
+GOV-0114,custodian,suspected manipulation,low,limited,moderate,partially reversible,marketplace,conflict,high,no,,,unadjudicated
+GOV-0115,protocol,suspected manipulation,low,substantial,high,partially reversible,asset,uncertain,none,yes,,,unadjudicated
+GOV-0116,DAO,provenance inconsistency,high,substantial,low,irreversible,marketplace,identified,elevated,yes,,,unadjudicated
+GOV-0117,protocol,detector disagreement,low,substantial,moderate,irreversible,protocol,identified,none,yes,,,unadjudicated
+GOV-0118,marketplace,detector disagreement,high,strong,high,reversible,asset,conflict,elevated,unclear,,,unadjudicated
+GOV-0119,marketplace,policy dispute,high,strong,moderate,partially reversible,asset,conflict,none,unclear,,,unadjudicated
+GOV-0120,marketplace,policy dispute,high,insufficient,high,reversible,wallet cluster,conflict,none,unclear,,,unadjudicated
+GOV-0121,protocol,policy dispute,high,limited,low,partially reversible,wallet cluster,identified,high,unclear,,,unadjudicated
+GOV-0122,DAO,policy dispute,moderate,insufficient,low,reversible,asset,identified,none,yes,,,unadjudicated
+GOV-0123,DAO,detector disagreement,high,insufficient,low,partially reversible,protocol,conflict,none,unclear,,,unadjudicated
+GOV-0124,marketplace,provenance inconsistency,moderate,strong,high,reversible,wallet cluster,conflict,elevated,yes,,,unadjudicated
+GOV-0125,DAO,policy dispute,high,substantial,high,irreversible,wallet cluster,identified,elevated,yes,,,unadjudicated
+GOV-0126,DAO,provenance inconsistency,low,substantial,moderate,reversible,asset,uncertain,elevated,yes,,,unadjudicated
+GOV-0127,DAO,detector disagreement,moderate,limited,moderate,irreversible,wallet cluster,uncertain,none,no,,,unadjudicated
+GOV-0128,marketplace,detector disagreement,low,strong,low,partially reversible,marketplace,conflict,none,yes,,,unadjudicated
+GOV-0129,DAO,policy dispute,high,limited,high,reversible,asset,conflict,high,yes,,,unadjudicated
+GOV-0130,protocol,suspected manipulation,moderate,insufficient,moderate,partially reversible,protocol,identified,elevated,no,,,unadjudicated
+GOV-0131,marketplace,detector disagreement,moderate,substantial,high,partially reversible,marketplace,conflict,none,unclear,,,unadjudicated
+GOV-0132,custodian,provenance inconsistency,low,strong,low,reversible,marketplace,uncertain,high,unclear,,,unadjudicated
+GOV-0133,protocol,detector disagreement,low,limited,low,reversible,marketplace,conflict,high,yes,,,unadjudicated
+GOV-0134,protocol,detector disagreement,moderate,limited,high,reversible,wallet cluster,identified,high,yes,,,unadjudicated
+GOV-0135,marketplace,policy dispute,moderate,limited,low,reversible,asset,identified,elevated,no,,,unadjudicated
+GOV-0136,protocol,suspected manipulation,low,limited,moderate,partially reversible,marketplace,identified,high,unclear,,,unadjudicated
+GOV-0137,custodian,detector disagreement,high,insufficient,moderate,partially reversible,wallet cluster,conflict,elevated,unclear,,,unadjudicated
+GOV-0138,DAO,suspected manipulation,moderate,insufficient,low,reversible,marketplace,uncertain,high,no,,,unadjudicated
+GOV-0139,DAO,detector disagreement,low,strong,high,reversible,wallet cluster,uncertain,high,yes,,,unadjudicated
+GOV-0140,protocol,suspected manipulation,moderate,limited,high,partially reversible,protocol,identified,high,unclear,,,unadjudicated
+GOV-0141,custodian,policy dispute,low,substantial,moderate,partially reversible,asset,identified,high,no,,,unadjudicated
+GOV-0142,DAO,provenance inconsistency,high,strong,moderate,partially reversible,asset,uncertain,none,yes,,,unadjudicated
+GOV-0143,DAO,provenance inconsistency,moderate,insufficient,moderate,reversible,protocol,conflict,elevated,unclear,,,unadjudicated
+GOV-0144,marketplace,policy dispute,low,strong,low,reversible,wallet cluster,conflict,high,unclear,,,unadjudicated
+GOV-0145,DAO,policy dispute,low,insufficient,moderate,irreversible,wallet cluster,uncertain,high,no,,,unadjudicated
+GOV-0146,protocol,provenance inconsistency,moderate,limited,high,reversible,protocol,uncertain,elevated,unclear,,,unadjudicated
+GOV-0147,marketplace,suspected manipulation,high,limited,low,reversible,asset,identified,elevated,no,,,unadjudicated
+GOV-0148,DAO,suspected manipulation,low,insufficient,low,partially reversible,marketplace,conflict,none,unclear,,,unadjudicated
+GOV-0149,marketplace,provenance inconsistency,moderate,strong,moderate,partially reversible,wallet cluster,conflict,none,no,,,unadjudicated
+GOV-0150,marketplace,detector disagreement,moderate,substantial,low,irreversible,asset,conflict,none,yes,,,unadjudicated
+GOV-0151,DAO,policy dispute,low,substantial,low,partially reversible,protocol,identified,elevated,unclear,,,unadjudicated
+GOV-0152,custodian,provenance inconsistency,moderate,substantial,moderate,reversible,marketplace,uncertain,elevated,yes,,,unadjudicated
+GOV-0153,DAO,policy dispute,high,strong,low,reversible,marketplace,uncertain,elevated,yes,,,unadjudicated
+GOV-0154,marketplace,policy dispute,moderate,insufficient,low,reversible,protocol,conflict,elevated,yes,,,unadjudicated
+GOV-0155,custodian,policy dispute,high,limited,low,partially reversible,asset,uncertain,high,yes,,,unadjudicated
+GOV-0156,DAO,policy dispute,moderate,strong,high,irreversible,asset,uncertain,none,no,,,unadjudicated
+GOV-0157,custodian,detector disagreement,high,strong,moderate,irreversible,protocol,identified,none,yes,,,unadjudicated
+GOV-0158,marketplace,detector disagreement,moderate,strong,high,reversible,asset,conflict,high,unclear,,,unadjudicated
+GOV-0159,custodian,provenance inconsistency,moderate,strong,high,reversible,protocol,identified,high,yes,,,unadjudicated
+GOV-0160,DAO,policy dispute,low,limited,high,irreversible,wallet cluster,uncertain,elevated,unclear,,,unadjudicated
+GOV-0161,marketplace,policy dispute,high,substantial,low,partially reversible,asset,identified,elevated,no,,,unadjudicated
+GOV-0162,DAO,provenance inconsistency,high,insufficient,moderate,irreversible,marketplace,conflict,high,no,,,unadjudicated
+GOV-0163,DAO,policy dispute,high,substantial,low,irreversible,protocol,uncertain,none,unclear,,,unadjudicated
+GOV-0164,marketplace,provenance inconsistency,low,limited,low,reversible,protocol,uncertain,elevated,yes,,,unadjudicated
+GOV-0165,protocol,provenance inconsistency,low,insufficient,moderate,irreversible,asset,uncertain,high,yes,,,unadjudicated
+GOV-0166,custodian,provenance inconsistency,moderate,insufficient,high,reversible,marketplace,uncertain,none,yes,,,unadjudicated
+GOV-0167,DAO,provenance inconsistency,moderate,substantial,low,irreversible,asset,identified,elevated,yes,,,unadjudicated
+GOV-0168,marketplace,detector disagreement,moderate,substantial,moderate,irreversible,asset,conflict,elevated,yes,,,unadjudicated
+GOV-0169,marketplace,policy dispute,high,limited,low,partially reversible,wallet cluster,identified,high,unclear,,,unadjudicated
+GOV-0170,custodian,detector disagreement,low,strong,low,irreversible,asset,conflict,none,unclear,,,unadjudicated
+GOV-0171,protocol,policy dispute,low,strong,low,partially reversible,asset,conflict,elevated,no,,,unadjudicated
+GOV-0172,marketplace,provenance inconsistency,low,insufficient,high,partially reversible,protocol,identified,none,unclear,,,unadjudicated
+GOV-0173,custodian,provenance inconsistency,high,substantial,high,reversible,wallet cluster,conflict,elevated,yes,,,unadjudicated
+GOV-0174,protocol,policy dispute,moderate,insufficient,moderate,reversible,asset,uncertain,elevated,yes,,,unadjudicated
+GOV-0175,DAO,provenance inconsistency,low,limited,moderate,irreversible,asset,identified,none,yes,,,unadjudicated
+GOV-0176,custodian,detector disagreement,moderate,limited,moderate,irreversible,protocol,identified,none,no,,,unadjudicated
+GOV-0177,DAO,detector disagreement,low,substantial,low,reversible,wallet cluster,uncertain,high,yes,,,unadjudicated
+GOV-0178,protocol,detector disagreement,low,limited,high,reversible,protocol,identified,elevated,unclear,,,unadjudicated
+GOV-0179,DAO,policy dispute,moderate,substantial,low,reversible,wallet cluster,uncertain,high,unclear,,,unadjudicated
+GOV-0180,DAO,suspected manipulation,low,substantial,moderate,reversible,asset,uncertain,high,unclear,,,unadjudicated
+GOV-0181,custodian,policy dispute,moderate,substantial,low,partially reversible,marketplace,identified,high,yes,,,unadjudicated
+GOV-0182,marketplace,provenance inconsistency,moderate,strong,high,reversible,wallet cluster,conflict,elevated,unclear,,,unadjudicated
+GOV-0183,custodian,detector disagreement,moderate,limited,high,irreversible,protocol,conflict,high,unclear,,,unadjudicated
+GOV-0184,DAO,provenance inconsistency,moderate,substantial,high,partially reversible,wallet cluster,uncertain,none,yes,,,unadjudicated
+GOV-0185,protocol,provenance inconsistency,high,substantial,high,partially reversible,asset,conflict,elevated,yes,,,unadjudicated
+GOV-0186,DAO,policy dispute,moderate,insufficient,moderate,reversible,wallet cluster,conflict,high,unclear,,,unadjudicated
+GOV-0187,marketplace,suspected manipulation,moderate,substantial,low,reversible,marketplace,identified,high,unclear,,,unadjudicated
+GOV-0188,protocol,detector disagreement,moderate,limited,moderate,irreversible,wallet cluster,identified,high,no,,,unadjudicated
+GOV-0189,DAO,provenance inconsistency,low,substantial,moderate,reversible,asset,identified,high,yes,,,unadjudicated
+GOV-0190,custodian,policy dispute,high,substantial,high,irreversible,wallet cluster,uncertain,high,yes,,,unadjudicated
+GOV-0191,marketplace,detector disagreement,moderate,substantial,low,reversible,protocol,uncertain,elevated,yes,,,unadjudicated

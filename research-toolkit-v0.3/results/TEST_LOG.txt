@@ -1,0 +1,33 @@
+test_bad_group (test_researchkit.TestData.test_bad_group) ... ok
+test_bad_label (test_researchkit.TestData.test_bad_label) ... ok
+test_calibration (test_researchkit.TestData.test_calibration) ... ok
+test_catalog_counts (test_researchkit.TestData.test_catalog_counts) ... ok
+test_invalid_probabilities (test_researchkit.TestData.test_invalid_probabilities) ... ok
+test_metrics (test_researchkit.TestData.test_metrics) ... ok
+test_no_exact_text_overlap (test_researchkit.TestData.test_no_exact_text_overlap) ... ok
+test_validation_threshold (test_researchkit.TestData.test_validation_threshold) ... ok
+test_windows (test_researchkit.TestData.test_windows) ... ok
+test_external_fixture_metrics (test_researchkit.TestExternal.test_external_fixture_metrics) ... ok
+test_no_future_features (test_researchkit.TestExternal.test_no_future_features) ... ok
+test_retail_import (test_researchkit.TestExternal.test_retail_import) ... ok
+test_synthetic_demand (test_researchkit.TestExternal.test_synthetic_demand) ... ok
+test_blank (test_researchkit.TestGovernance.test_blank) ... ok
+test_paired_agreement (test_researchkit.TestGovernance.test_paired_agreement) ... ok
+test_unknown_rule (test_researchkit.TestGovernance.test_unknown_rule) ... ok
+test_unknown_scenario (test_researchkit.TestGovernance.test_unknown_scenario) ... ok
+test_unknown_tier (test_researchkit.TestGovernance.test_unknown_tier) ... ok
+test_version_mismatch (test_researchkit.TestGovernance.test_version_mismatch) ... ok
+test_cost (test_researchkit.TestInventory.test_cost) ... ok
+test_feasible (test_researchkit.TestInventory.test_feasible) ... ok
+test_invalid_action (test_researchkit.TestInventory.test_invalid_action) ... ok
+test_shortage (test_researchkit.TestInventory.test_shortage) ... ok
+test_clean (test_researchkit.TestLedger.test_clean) ... ok
+test_full_rewrite_limit (test_researchkit.TestLedger.test_full_rewrite_limit) ... ok
+test_missing (test_researchkit.TestLedger.test_missing) ... ok
+test_payload (test_researchkit.TestLedger.test_payload) ... ok
+test_test_shipments (test_researchkit.TestLedger.test_test_shipments) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.626s
+
+OK

@@ -1,0 +1,40 @@
+{'train_rows': 337, 'calibration_rows': 182, 'test_rows': 184, 'raw_rows': 731}
+            model   n         mae        rmse     wape  coverage  calibration_radius
+      28-day mean 184  920.005823 1349.557514 0.152245  0.864130         1750.107143
+gradient boosting 184 2679.451396 2938.852633 0.443402  0.554348         2949.253856
+        last week 184 1129.788043 1648.402618 0.186960  0.869565         2358.000000
+            ridge 184 2344.124861 2771.613460 0.387911  0.875000         3933.296758
+        yesterday 184  840.076087 1218.977431 0.139018  0.907609         2013.000000
+            model  baseline  mae_reduction         p025        p975  block_days
+      28-day mean last week     209.782220    33.770788  397.995395          14
+gradient boosting last week   -1549.663352 -2112.504343 -943.135510          14
+        last week last week       0.000000     0.000000    0.000000          14
+            ridge last week   -1214.336818 -1782.436559 -606.147466          14
+        yesterday last week     289.711957    68.793886  537.533424          14
+            model  shortage_weight  excess_weight   n      buffer  mean_proxy_cost  mean_shortfall  mean_unused  shortfall_rate
+      28-day mean              1.0              1 184  514.821429       996.358696       97.929348   898.429348        0.271739
+      28-day mean              2.0              1 184  723.750000      1165.456522       52.005435  1061.445652        0.163043
+      28-day mean              4.0              1 184 1142.000000      1492.467391       12.961957  1440.619565        0.043478
+gradient boosting              1.0              1 184 1656.315568      1467.114130     1166.505435   300.608696        0.777174
+gradient boosting              2.0              1 184 2172.335567      2024.146739      791.342391   441.461957        0.657609
+gradient boosting              4.0              1 184 2617.851215      2693.885870      519.646739   615.298913        0.559783
+        last week              1.0              1 184  170.000000      1153.168478      399.336957   753.831522        0.358696
+        last week              2.0              1 184  785.000000      1663.961957      231.489130  1200.983696        0.201087
+        last week              4.0              1 184 1193.000000      2164.152174      157.331522  1534.826087        0.152174
+            ridge              1.0              1 184 -888.216908      1740.902174      174.271739  1566.630435        0.233696
+            ridge              2.0              1 184 -118.123498      2289.646739       42.402174  2204.842391        0.097826
+            ridge              4.0              1 184  355.444220      2693.983696       11.586957  2647.635870        0.038043
+        yesterday              1.0              1 184   66.000000       838.434783      378.179348   460.255435        0.489130
+        yesterday              2.0              1 184  455.000000      1169.668478      232.864130   703.940217        0.260870
+        yesterday              4.0              1 184  793.000000      1601.059783      158.396739   967.472826        0.184783
+                                               case  verified  expected
+                                    original quorum      True      True
+                           two of four insufficient     False     False
+                                  duplicate witness     False     False
+                       receipt for other checkpoint     False     False
+                                    unknown witness     False     False
+     compromised primary plus one colluding witness     False     False
+   compromised primary plus two colluding witnesses      True      True
+                                  legitimate append      True      True
+old valid certificate without freshness requirement      True      True
+        honest witnesses reject conflicting history      True      True

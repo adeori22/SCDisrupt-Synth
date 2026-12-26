@@ -1,0 +1,17 @@
+                       dataset                                         method  train_n  test_n  test_pos  accuracy  balanced_accuracy     f1  average_precision  roc_auc
+         ai_operations_sla.csv                                     prior-only     1680     360       164    0.5444             0.5000 0.0000             0.4556   0.5000
+         ai_operations_sla.csv           logistic (observation-time features)     1680     360       164    0.7861             0.7822 0.7586             0.8295   0.8541
+supply_chain_delivery_risk.csv                                     prior-only     1680     360       131    0.6361             0.5000 0.0000             0.3639   0.5000
+supply_chain_delivery_risk.csv           logistic (observation-time features)     1680     360       131    0.7083             0.6629 0.5532             0.6528   0.7471
+               SCDisrupt-Synth                                     prior-only      455      84        14    0.8333             0.5000 0.0000             0.1667   0.5000
+               SCDisrupt-Synth                      text-only TF-IDF logistic      455      84        14    1.0000             1.0000 1.0000             1.0000   1.0000
+               SCDisrupt-Synth synthetic signal-score proxy (diagnostic only)      455      84        14    1.0000             1.0000 1.0000             1.0000   1.0000
+{
+  "scdisrupt_test_template_overlap_fraction": 0.9821428571428571,
+  "scdisrupt_test_record_count": 336,
+  "traceability_test_shipments": 60,
+  "traceability_test_flagged": 17,
+  "traceability_test_audit_accuracy": 1.0,
+  "traceability_test_false_negatives": 0,
+  "traceability_test_false_positives": 0
+}

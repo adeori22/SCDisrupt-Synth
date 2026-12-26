@@ -1,0 +1,8 @@
+{
+  "start": "1992-01-01",
+  "end": "2025-04-01",
+  "observations": 400,
+  "calibration_months": 48,
+  "test_months": 64,
+  "snapshot_sha256": "e5dbe8c27b60071bb5d25e8aab313f1ce023e81f974919ed1a67608f862e2111"
+}

@@ -1,0 +1,5 @@
+method,test_rows,mae,wape
+last demand,1080,1.479630,1.217988
+seasonal naive,1080,1.509259,1.242378
+7 day mean,1080,1.268933,1.044549
+gradient boosting,1080,1.290797,1.062547

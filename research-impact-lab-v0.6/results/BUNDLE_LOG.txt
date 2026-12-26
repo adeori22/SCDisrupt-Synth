@@ -1,0 +1,1 @@
+{"verified": true, "boundary": "Signature and checkpoint consistency only; no independent identity, freshness, security or authorship claim."}

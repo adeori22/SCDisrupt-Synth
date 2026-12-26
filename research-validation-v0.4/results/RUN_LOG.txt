@@ -1,0 +1,11 @@
+                scenario  n  average_precision  balanced_accuracy
+             all sources 90           0.431754           0.649068
+without financial report 90           0.401892           0.634576
+            without news 90           0.450422           0.641822
+    without social media 90           0.431831           0.618012
+        without supplier 90           0.387342           0.656315
+                 no text 90           0.350801           0.506211
+      random missing 25% 90           0.434928           0.618012
+      random missing 50% 90           0.371327           0.639752
+      random missing 75% 90           0.359116           0.546584
+Inventory groups: 20 positive: 11 negative: 9 ties: 0

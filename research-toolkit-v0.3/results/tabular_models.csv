@@ -1,0 +1,10 @@
+dataset,model,n,positive,threshold,balanced_accuracy,average_precision,roc_auc,brier,ece,f1
+ai_operations_sla,training prevalence,360,164,0.500000,0.500000,0.455556,0.500000,0.248027,0.001587,0.000000
+ai_operations_sla,logistic,360,164,0.550000,0.774079,0.829488,0.854063,0.154175,0.042153,0.744337
+ai_operations_sla,gradient boosting,360,164,0.600000,0.732392,0.795933,0.832317,0.173902,0.086870,0.688963
+supply_chain_delivery_risk,training prevalence,360,131,0.500000,0.500000,0.363889,0.500000,0.232089,0.024802,0.000000
+supply_chain_delivery_risk,logistic,360,131,0.400000,0.673772,0.652783,0.747092,0.190078,0.060512,0.596491
+supply_chain_delivery_risk,gradient boosting,360,131,0.500000,0.628004,0.597028,0.698190,0.212462,0.093508,0.517928
+review_integrity_signals,training prevalence,180,41,0.500000,0.500000,0.227778,0.500000,0.179533,0.060317,0.000000
+review_integrity_signals,logistic,180,41,0.400000,0.671170,0.478690,0.742937,0.155688,0.069049,0.488889
+review_integrity_signals,gradient boosting,180,41,0.100000,0.681611,0.473578,0.706264,0.178661,0.129979,0.488550

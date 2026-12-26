@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, cite the exact revision and original dataset; confirm contributor attribution with the maintainers."
+title: "Research Impact Lab: Observed Operations and Witnessed Checkpoint Experiments"
+type: software
+version: "0.6.0"
+authors:
+  - name: "SCDisrupt-Synth Research Project"
+repository-code: "https://github.com/adeori22/SCDisrupt-Synth"
+references:
+  - type: data
+    title: "Bike Sharing"
+    authors:
+      - family-names: Fanaee-T
+        given-names: Hadi
+    year: 2013
+    doi: "10.24432/C5W894"

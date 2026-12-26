@@ -1,0 +1,57 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event": {
+        "case": 1,
+        "record": "hypothetical review received"
+      },
+      "digest": "1792fa8b0835d6fb14a90e30473baac0419e5463367dbe2e4876587f4b752188"
+    },
+    {
+      "index": 1,
+      "previous": "1792fa8b0835d6fb14a90e30473baac0419e5463367dbe2e4876587f4b752188",
+      "event": {
+        "case": 2,
+        "record": "hypothetical assessment recorded"
+      },
+      "digest": "6e7ea3630219768810f148bcb6177493e51efa2d16191ff16d7df7aab605256f"
+    }
+  ],
+  "checkpoint": {
+    "body": {
+      "type": "primary-checkpoint-v1",
+      "log_id": "fictional-demo-v06",
+      "length": 2,
+      "head": "6e7ea3630219768810f148bcb6177493e51efa2d16191ff16d7df7aab605256f"
+    },
+    "signature": "8c82a7d977e89a389a6695291832fd054baa2f304928acae64314404e1987ec6bc96445143eb58342a4efda7a715d39eaf131bd2fa09ad8373a1c205c457eb09"
+  },
+  "receipts": [
+    {
+      "body": {
+        "type": "witness-receipt-v1",
+        "witness_id": "A",
+        "checkpoint_digest": "81a6ef1becab957082f3dcddb91add53766bc06d52d9262eba92043748fa954d"
+      },
+      "signature": "c34d79cb5c7e4b0b51a64ee463950bd8087bb7ee047b20d7040e41de55a07121085e2fef05abcf8fd7898f47977335199d54b2807d5331ec8d0eb43e4ab50301"
+    },
+    {
+      "body": {
+        "type": "witness-receipt-v1",
+        "witness_id": "B",
+        "checkpoint_digest": "81a6ef1becab957082f3dcddb91add53766bc06d52d9262eba92043748fa954d"
+      },
+      "signature": "e193f4f557511196cb38bed6f593781728abc49c1fdef25c6c16ed9d498d10b26b04b3c2dcf8fc690b54af0dc2fc5647480ad01e0a7032ef75022d498c3e2a06"
+    },
+    {
+      "body": {
+        "type": "witness-receipt-v1",
+        "witness_id": "C",
+        "checkpoint_digest": "81a6ef1becab957082f3dcddb91add53766bc06d52d9262eba92043748fa954d"
+      },
+      "signature": "3c4680ade184c28ec183fb9d91410aca99a01862b0e77508818d8dfc681ded1cb0b958b7619d62c73a4d05b4023f1ba9eb6722bf903002ea62d873d063ef720f"
+    }
+  ]
+}

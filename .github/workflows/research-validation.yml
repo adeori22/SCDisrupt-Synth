@@ -1,0 +1,31 @@
+name: Research toolkit verification
+on:
+  pull_request:
+    paths: ['research-toolkit-v0.3/**', 'research-benchmarks-v0.2/**', '.github/workflows/research-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '2'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Original data integrity
+        working-directory: research-benchmarks-v0.2
+        run: python verify_release.py
+      - name: Install toolkit dependencies
+        working-directory: research-toolkit-v0.3
+        run: python -m pip install -r requirements.txt
+      - name: Test and reproduce
+        working-directory: research-toolkit-v0.3
+        run: |
+          python -m unittest discover -s tests -v
+          python run_experiments.py
+          python build_notebooks.py --execute

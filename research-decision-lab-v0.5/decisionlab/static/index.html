@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Decision Lab</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#182d3b;background:#f4f6f4;font-size:16px}*{box-sizing:border-box}body{margin:0;padding:32px 20px}main{max-width:1000px;margin:auto}h1{margin:0 0 10px;font-size:2rem}p{line-height:1.5;color:#435762}section{border:1px solid #cbd5d1;background:white;border-radius:12px;padding:22px;margin:20px 0}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}label{display:flex;flex-direction:column;font-size:.9rem;gap:6px}input{font:inherit;padding:9px;border:1px solid #aab6b5;border-radius:6px;min-width:0}button{align-self:end;background:#14624f;color:white;font:inherit;border:0;padding:10px 15px;border-radius:8px;cursor:pointer}button:disabled{opacity:.65;cursor:wait}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.metric{border-left:3px solid #14624f;padding:12px;background:#eef5f1}.metric strong{display:block;font-size:1.8rem}.metric span{font-size:.88rem;color:#435762}#error{color:#962a26}footer{color:#435762;font-size:.9rem}
+</style>
+<main><h1>Inventory Decision Lab</h1><p>Compare a nominal expected-cost order with a policy designed to minimize worst-case normalized regret across three hypothetical shortage-cost regimes. Use fictional inputs only.</p>
+<section><h2>Scenario inputs</h2><form id="scenario">
+<label>Forecast demand (units)<input name="forecast_units" type="number" value="50" min="1" max="10000" required></label>
+<label>Forecast uncertainty (fraction)<input name="forecast_uncertainty" type="number" value=".35" min="0" max="2" step=".01" required></label>
+<label>Available inventory (units)<input name="available_inventory" type="number" value="25" min="0" max="10000" required></label>
+<label>Order capacity (units)<input name="order_capacity" type="number" value="40" min="0" max="1000" required></label>
+<label>Purchase cost per unit<input name="purchase_cost_per_unit" type="number" value="2" min="0" max="10000" step=".01" required></label>
+<label>Shortage cost per unit<input name="shortage_penalty_per_unit" type="number" value="8" min="0" max="10000" step=".01" required></label>
+<label>Holding cost per unit<input name="holding_penalty_per_unit" type="number" value="3" min="0" max="10000" step=".01" required></label>
+<button type="submit">Compare policies</button></form>
+<p id="error" role="alert"></p></section>
+<section id="result" hidden aria-live="polite"><h2>Illustrative decision</h2><div class="cards">
+<div class="metric"><span>Nominal order</span><strong id="nominal"></strong><span>units</span></div>
+<div class="metric"><span>Robust order</span><strong id="robust"></strong><span>units</span></div>
+<div class="metric"><span>Empirical demand scenarios</span><strong id="range"></strong><span>units</span></div>
+<div class="metric"><span>Expected nominal cost</span><strong id="ncost"></strong><span>fictional units</span></div>
+<div class="metric"><span>Expected robust cost</span><strong id="rcost"></strong><span>fictional units at nominal scenario</span></div>
+</div><p id="limits"></p></section>
+<footer>Research demonstration only. Empirical demand scenarios are derived from fictional benchmark training records; no live orders, third-party systems or actual business records are used.</footer>
+</main>
+<script>
+const form=document.querySelector("#scenario"),button=form.querySelector("button"),err=document.querySelector("#error"),result=document.querySelector("#result");
+form.addEventListener("submit",async e=>{e.preventDefault();button.disabled=true;err.textContent="";result.hidden=true;try{const body=Object.fromEntries([...new FormData(form)].map(([k,v])=>[k,Number(v)]));const res=await fetch("/inventory",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});if(!res.ok)throw Error("Check the input ranges and local service.");const x=await res.json();for(const [id,v] of [["nominal",x.nominal_order],["robust",x.robust_order],["range",x.scenario_demand_range.join("–")],["ncost",x.nominal_expected_cost.toFixed(2)],["rcost",x.robust_expected_cost.toFixed(2)],["limits",x.limitations]])document.getElementById(id).textContent=v;result.hidden=false;}catch(e){err.textContent=e.message;}finally{button.disabled=false;}});
+</script></html>

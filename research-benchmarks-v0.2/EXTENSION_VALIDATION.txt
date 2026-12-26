@@ -1,0 +1,5 @@
+Disruption challenge 600 windows; test 90 text-only balanced accuracy 0.5021 AP 0.3612
+Train/test text record overlap 0
+Retail demand test 1080 7day-mean MAE 1.2689 RF MAE 1.2767
+Review integrity test 180 logistic balanced accuracy 0.6348 AP 0.4787
+Governance stimuli 192 unadjudicated; no correctness measure claimed

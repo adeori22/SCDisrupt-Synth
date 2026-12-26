@@ -1,0 +1,2 @@
+# Automated verification
+The included workflow template checks original data hashes, installs pinned dependencies, runs the unit tests and executes the diagnostic scripts and all seven notebook code-cell sequences. It does not publish data, write back results, or use credentials. The root workflow file, if installed and enabled at .github/workflows/research-validation.yml, runs on pull requests and manual dispatch. A committed workflow is not evidence of a successful hosted run; check GitHub Actions status.
