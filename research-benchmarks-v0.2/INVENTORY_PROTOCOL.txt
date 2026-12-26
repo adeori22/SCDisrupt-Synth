@@ -1,0 +1,2 @@
+Validation-selected buffer factor: 0.75
+Training=1440, validation=480, test=480. Disjoint supplier groups and date periods. Test congestion intentionally shifted. All monetary values are fictional cost units. Hindsight is non-deployable.

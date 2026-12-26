@@ -1,0 +1,116 @@
+dataset,field,dtype,description,missing_rows
+scdisrupt_synth_v1,record_id,object,Unique source-record key,0
+scdisrupt_synth_v1,window_id,object,Prediction-window group key,0
+scdisrupt_synth_v1,observation_date,object,Synthetic date of available features,0
+scdisrupt_synth_v1,event_date,object,Synthetic event date; may be post-observation or chain event date; exclude as predictor for SCDisrupt,1920
+scdisrupt_synth_v1,source_type,object,Observation channel (four per window),0
+scdisrupt_synth_v1,industry,object,Synthetic industry group,0
+scdisrupt_synth_v1,region,object,Synthetic geographic category,0
+scdisrupt_synth_v1,signal_text,object,Generated text observation; not human communication,0
+scdisrupt_synth_v1,source_signal_score,float64,"Artificial source score, potentially label-conditioned; diagnostic only",0
+scdisrupt_synth_v1,disruption_imminent,int64,"Artificial 14-day target, 1=yes",0
+scdisrupt_synth_v1,disruption_category,object,Outcome category; not a permitted predictor,0
+scdisrupt_synth_v1,severity,object,"Synthetic severity; outcome annotation for original SCDisrupt, observation-time feature for SLA",0
+scdisrupt_synth_v1,lead_time_days,float64,Outcome-dependent interval; exclude from prediction,1920
+scdisrupt_synth_v1,split,object,Fixed train/validation/test assignment,0
+scdisrupt_synth_v1,synthetic,int64,Synthetic-record flag,0
+scdisrupt_synth_v1,annotation_basis,object,Synthetic label provenance metadata; not predictor,0
+disruption_template_holdout,record_id,object,Unique source-record key,0
+disruption_template_holdout,window_id,object,Prediction-window group key,0
+disruption_template_holdout,source_type,object,Observation channel (four per window),0
+disruption_template_holdout,observation_date,object,Synthetic date of available features,0
+disruption_template_holdout,sector,object,Synthetic sector category,0
+disruption_template_holdout,signal_text,object,Generated text observation; not human communication,0
+disruption_template_holdout,congestion_index,float64,"Artificial congestion index [0,1]",0
+disruption_template_holdout,inventory_buffer_days,int64,Synthetic days of stock protection,0
+disruption_template_holdout,disruption_next_7d,int64,Stochastic 7-day target (0/1),0
+disruption_template_holdout,split,object,Fixed train/validation/test assignment,0
+ai_operations_sla,case_id,object,Fictional unique case key,0
+ai_operations_sla,observation_date,object,Synthetic date of available features,0
+ai_operations_sla,site_id,object,Fictional site group; not identity of a real organization,0
+ai_operations_sla,case_type,object,Synthetic operational exception category,0
+ai_operations_sla,severity,object,"Synthetic severity; outcome annotation for original SCDisrupt, observation-time feature for SLA",0
+ai_operations_sla,queue_depth,int64,Pending case count,0
+ai_operations_sla,staff_on_shift,int64,Staff count,0
+ai_operations_sla,arrivals_last_hour,int64,Case arrivals over preceding hour,0
+ai_operations_sla,prior_retries,int64,Previous retries count,0
+ai_operations_sla,external_dependency,int64,External dependency flag (0/1),0
+ai_operations_sla,age_minutes,int64,Elapsed minutes at observation,0
+ai_operations_sla,routing_confidence,float64,"Synthetic routing confidence in [0,1]",0
+ai_operations_sla,sla_breach_next_4h,int64,Stochastic artificial outcome (0/1),0
+ai_operations_sla,split,object,Fixed train/validation/test assignment,0
+blockchain_traceability_events,shipment_id,object,Fictional shipment group,0
+blockchain_traceability_events,sequence,int64,Expected event index 0–3,0
+blockchain_traceability_events,event_type,object,"Manufacture, dispatch, handover, receipt; governance uses scenario event class",0
+blockchain_traceability_events,actor_id,object,Fictional actor,0
+blockchain_traceability_events,event_date,object,Synthetic event date; may be post-observation or chain event date; exclude as predictor for SCDisrupt,0
+blockchain_traceability_events,lot_id,object,Fictional lot identifier,0
+blockchain_traceability_events,previous_hash,object,Prior SHA-256 digest or GENESIS,0
+blockchain_traceability_events,event_hash,object,Digest of specific ordered event fields; see generate.py,0
+blockchain_traceability_events,shipment_integrity_issue,int64,Injected shipment label (0/1); evaluation only,0
+blockchain_traceability_events,injected_issue_type,object,Injected anomaly class; evaluation only,0
+blockchain_traceability_events,split,object,Fixed train/validation/test assignment,0
+supply_chain_delivery_risk,order_id,object,Fictional order key,0
+supply_chain_delivery_risk,observation_date,object,Synthetic date of available features,0
+supply_chain_delivery_risk,supplier_id,object,Fictional supplier group,0
+supply_chain_delivery_risk,region,object,Synthetic geographic category,0
+supply_chain_delivery_risk,product_category,object,Synthetic product group,0
+supply_chain_delivery_risk,planned_transit_days,int64,Planned transit duration in days,0
+supply_chain_delivery_risk,inventory_cover_days,int64,Synthetic stock coverage in days,0
+supply_chain_delivery_risk,historical_on_time_rate,float64,"Artificial past on-time fraction [0,1]",0
+supply_chain_delivery_risk,forecast_error_rate,float64,"Artificial forecast-error fraction [0,1]",0
+supply_chain_delivery_risk,port_congestion_index,float64,"Artificial congestion index [0,1]",0
+supply_chain_delivery_risk,alternate_supplier_available,int64,Alternative supply flag (0/1),0
+supply_chain_delivery_risk,open_order_backlog,int64,Open-order count,0
+supply_chain_delivery_risk,regional_disruption_flag,int64,Synthetic observed disruption flag (0/1),0
+supply_chain_delivery_risk,late_delivery,int64,Stochastic simulated late outcome (0/1),0
+supply_chain_delivery_risk,split,object,Fixed train/validation/test assignment,0
+intermittent_retail_demand,sku_id,object,Fictional SKU key; repeated by date,0
+intermittent_retail_demand,forecast_date,object,Date for which demand is predicted,0
+intermittent_retail_demand,unit_price,float64,"Synthetic price, arbitrary currency units",0
+intermittent_retail_demand,target_weekday,int64,"Synthetic day index, 0–6",0
+intermittent_retail_demand,planned_promotion,int64,Promotion known before target (0/1),0
+intermittent_retail_demand,lag_1,int64,Sales units on previous day,0
+intermittent_retail_demand,lag_7,int64,Sales units seven days prior,0
+intermittent_retail_demand,mean_last_7,float64,Mean units over preceding seven days,0
+intermittent_retail_demand,zero_days_last_7,int64,Count of zero-demand days in preceding seven days,0
+intermittent_retail_demand,units_sold_target,int64,Synthetic units sold on target date,0
+intermittent_retail_demand,split,object,Fixed train/validation/test assignment,0
+review_integrity_signals,review_id,object,Fictional review key,0
+review_integrity_signals,arrival_date,object,Synthetic review arrival date,0
+review_integrity_signals,review_text,object,"Generic generated text, independent of label",0
+review_integrity_signals,verified_booking,int64,Artificial booking verification flag (0/1),0
+review_integrity_signals,account_age_days,int64,Synthetic account age in days,0
+review_integrity_signals,prior_review_count,int64,Previous review count,0
+review_integrity_signals,reviews_last_hour,int64,Synthetic burst count,0
+review_integrity_signals,text_similarity_index,float64,"Artificial similarity in [0,1]",0
+review_integrity_signals,synthetic_suspicious_review,int64,Stochastic suspicion flag; not verified fraud,0
+review_integrity_signals,split,object,Fixed train/validation/test assignment,0
+governance_scenario_stimuli,scenario_id,object,Unique fictional scenario key,0
+governance_scenario_stimuli,asset_context,object,Marketplace/custodian/DAO/protocol setting,0
+governance_scenario_stimuli,event_type,object,"Manufacture, dispatch, handover, receipt; governance uses scenario event class",0
+governance_scenario_stimuli,event_consequence,object,Illustrative low/moderate/high consequence,0
+governance_scenario_stimuli,evidence_quality,object,Illustrative evidence sufficiency category,0
+governance_scenario_stimuli,model_uncertainty,object,Illustrative uncertainty category,0
+governance_scenario_stimuli,reversibility,object,Illustrative practical reversibility category,0
+governance_scenario_stimuli,scope,object,Illustrative potential reach,0
+governance_scenario_stimuli,jurisdiction_status,object,Illustrative jurisdiction information status,0
+governance_scenario_stimuli,adversarial_suspicion,object,Illustrative adversarial risk category,0
+governance_scenario_stimuli,policy_authority_confirmed,object,Whether fictional authority is established,0
+governance_scenario_stimuli,reviewer_response_tier,float64,"Blank, reserved for independent evaluator",192
+governance_scenario_stimuli,reviewer_rationale,float64,"Blank, reserved for independent evaluator",192
+governance_scenario_stimuli,adjudication_status,object,Unadjudicated; no target truth,0
+inventory_decision_challenge,scenario_id,object,Unique fictional scenario key,0
+inventory_decision_challenge,observation_date,object,Synthetic date of available features,0
+inventory_decision_challenge,supplier_id,object,Fictional supplier group,0
+inventory_decision_challenge,forecast_units,int64,Baseline demand forecast in units,0
+inventory_decision_challenge,forecast_uncertainty,float64,"Synthetic relative demand dispersion [0.08,0.55]",0
+inventory_decision_challenge,congestion_index,float64,"Artificial congestion index [0,1]",0
+inventory_decision_challenge,planned_promotion,int64,Promotion known before target (0/1),0
+inventory_decision_challenge,available_inventory,int64,Units available before ordering,0
+inventory_decision_challenge,order_capacity,int64,Maximum replenishment units,0
+inventory_decision_challenge,shortage_penalty_per_unit,int64,Fictional per-unit underage cost,0
+inventory_decision_challenge,holding_penalty_per_unit,int64,Fictional per-unit overage cost,0
+inventory_decision_challenge,purchase_cost_per_unit,int64,Fictional per-unit order cost,0
+inventory_decision_challenge,realized_period_demand,int64,Stochastic realized demand (units); target only,0
+inventory_decision_challenge,split,object,Fixed train/validation/test assignment,0

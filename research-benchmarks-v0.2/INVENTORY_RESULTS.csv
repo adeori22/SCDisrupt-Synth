@@ -1,0 +1,6 @@
+policy,test_n,mean_cost,mean_short_units,mean_excess_units,stockout_rate,mean_order_units
+no order,480,229.177083,27.752083,15.216667,0.575000,0.000000
+point forecast,480,165.452083,16.250000,15.968750,0.510417,12.254167
+validation-tuned buffer,480,155.329167,13.320833,17.722917,0.427083,16.937500
+conditional quantile model,480,152.058333,12.802083,18.625000,0.393750,18.358333
+perfect hindsight lower bound,480,135.325000,11.162500,15.216667,0.302083,16.589583

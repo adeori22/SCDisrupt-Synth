@@ -1,0 +1,10 @@
+PASS scdisrupt_synth_v1.csv: 2400 rows, SHA-256 verified
+PASS disruption_template_holdout.csv: 2400 rows, SHA-256 verified
+PASS ai_operations_sla.csv: 2400 rows, SHA-256 verified
+PASS blockchain_traceability_events.csv: 1570 rows, SHA-256 verified
+PASS supply_chain_delivery_risk.csv: 2400 rows, SHA-256 verified
+PASS intermittent_retail_demand.csv: 6780 rows, SHA-256 verified
+PASS review_integrity_signals.csv: 1200 rows, SHA-256 verified
+PASS governance_scenario_stimuli.csv: 192 rows, SHA-256 verified
+PASS inventory_decision_challenge.csv: 2400 rows, SHA-256 verified
+PASS 9 artifacts, 21742 total rows

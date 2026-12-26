@@ -1,0 +1,26 @@
+{
+  "title": "SCDisrupt-Synth v1.0: A Multi-Source Synthetic Benchmark Dataset for Supply Chain Disruption Early-Warning Research",
+  "creator": "Abhilash Deori",
+  "version": "1.0",
+  "release_date": "2026-08-23",
+  "records": 2400,
+  "prediction_windows": 600,
+  "positive_windows": 120,
+  "negative_windows": 480,
+  "sources_per_window": 4,
+  "license_recommendation": "CC BY 4.0",
+  "keywords": [
+    "supply chain disruption",
+    "natural language processing",
+    "transformers",
+    "BERT",
+    "early warning",
+    "risk prediction",
+    "synthetic dataset",
+    "multi-source data",
+    "supply chain resilience",
+    "machine learning"
+  ],
+  "description": "A fully synthetic benchmark dataset for prototyping multi-source NLP and machine-learning systems for supply-chain disruption early warning. Each prediction window contains four synthetic text signals corresponding to news, social media, supplier communications, and financial reports.",
+  "important_notice": "This dataset is synthetic. It contains no Amazon data, no proprietary company data, and no real supplier communications. It must not be represented as the empirical dataset used in any prior paper unless that is factually true."
+}

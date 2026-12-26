@@ -1,0 +1,124 @@
+[
+  {
+    "dataset": "scdisrupt_synth_v1",
+    "rows": 2400,
+    "groups": 600,
+    "group_key": "window_id",
+    "target": "disruption_imminent",
+    "split_counts": {
+      "test": 336,
+      "train": 1820,
+      "validation": 244
+    },
+    "sha256": "7a5023d28a77086058003b6d3c4e964d5e436d4158fadd4623a9c0ce05e484c3",
+    "status": "Published original, byte-identical to repository; DOI 10.5281/zenodo.22073886."
+  },
+  {
+    "dataset": "disruption_template_holdout",
+    "rows": 2400,
+    "groups": 600,
+    "group_key": "window_id",
+    "target": "disruption_next_7d",
+    "split_counts": {
+      "test": 360,
+      "train": 1680,
+      "validation": 360
+    },
+    "sha256": "ea33b00c8918f9814eac81312f3e95e96ebd1cbc415411f0818923d3f62e5483",
+    "status": "AI-assisted synthetic challenge, not replacement of published dataset."
+  },
+  {
+    "dataset": "ai_operations_sla",
+    "rows": 2400,
+    "groups": 2400,
+    "group_key": "case_id",
+    "target": "sla_breach_next_4h",
+    "split_counts": {
+      "test": 360,
+      "train": 1680,
+      "validation": 360
+    },
+    "sha256": "b2b33fd54e9f5561d0968a989bbaa97a297f319e578490855ed3895b76b65f45",
+    "status": "AI-assisted synthetic benchmark."
+  },
+  {
+    "dataset": "blockchain_traceability_events",
+    "rows": 1570,
+    "groups": 400,
+    "group_key": "shipment_id",
+    "target": "shipment_integrity_issue",
+    "split_counts": {
+      "test": 237,
+      "train": 1098,
+      "validation": 235
+    },
+    "sha256": "a8db1600cbbc9ab79d4876cc2f08fb48e42c5645eb993ceccdeeb2c1869ab719",
+    "status": "AI-assisted synthetic technical audit."
+  },
+  {
+    "dataset": "supply_chain_delivery_risk",
+    "rows": 2400,
+    "groups": 2400,
+    "group_key": "order_id",
+    "target": "late_delivery",
+    "split_counts": {
+      "test": 360,
+      "train": 1680,
+      "validation": 360
+    },
+    "sha256": "738b99ae051aa28226c5bf5b9bbba499c583a437acb33ea2c6686b9a411b37f6",
+    "status": "AI-assisted synthetic benchmark."
+  },
+  {
+    "dataset": "intermittent_retail_demand",
+    "rows": 6780,
+    "groups": 60,
+    "group_key": "sku_id",
+    "target": "units_sold_target",
+    "split_counts": {
+      "test": 1080,
+      "train": 4620,
+      "validation": 1080
+    },
+    "sha256": "63a8eb773d7f2e6cfc3159fde800b62e076b992d13968cb8ea85f9390afc14f7",
+    "status": "AI-assisted synthetic benchmark."
+  },
+  {
+    "dataset": "review_integrity_signals",
+    "rows": 1200,
+    "groups": 1200,
+    "group_key": "review_id",
+    "target": "synthetic_suspicious_review",
+    "split_counts": {
+      "test": 180,
+      "train": 840,
+      "validation": 180
+    },
+    "sha256": "4543fce436daff1703200585d0220693153deb58b95bd8964b3713c7917a2bf1",
+    "status": "AI-assisted synthetic benchmark."
+  },
+  {
+    "dataset": "governance_scenario_stimuli",
+    "rows": 192,
+    "groups": 192,
+    "group_key": "scenario_id",
+    "target": null,
+    "split_counts": {},
+    "sha256": "f3c447c630896528094220ab2419c50e2ef4afb8f9f595d44911bf60a3190dee",
+    "status": "AI-assisted synthetic stimuli; distinct from frozen governance benchmark."
+  },
+  {
+    "dataset": "inventory_decision_challenge",
+    "rows": 2400,
+    "groups": 2400,
+    "group_key": "scenario_id",
+    "target": "realized_period_demand",
+    "split_counts": {
+      "test": 480,
+      "train": 1440,
+      "validation": 480
+    },
+    "sha256": "b164ea11318dbecfa9baf0a7e3492614f80796b72ae218d2ef14d14728a7e807",
+    "status": "AI-assisted synthetic decision benchmark; actual code and results included."
+  }
+]

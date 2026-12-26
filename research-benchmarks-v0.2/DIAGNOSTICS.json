@@ -1,0 +1,9 @@
+{
+  "scdisrupt_test_template_overlap_fraction": 0.9821428571428571,
+  "scdisrupt_test_record_count": 336,
+  "traceability_test_shipments": 60,
+  "traceability_test_flagged": 17,
+  "traceability_test_audit_accuracy": 1.0,
+  "traceability_test_false_negatives": 0,
+  "traceability_test_false_positives": 0
+}
