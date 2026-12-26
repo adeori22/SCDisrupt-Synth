@@ -1,0 +1,35 @@
+Observed retail sales {'start': '1992-01-01', 'end': '2025-04-01', 'observations': 400, 'calibration_months': 48, 'test_months': 64, 'snapshot_sha256': 'e5dbe8c27b60071bb5d25e8aab313f1ce023e81f974919ed1a67608f862e2111'}
+  period                 model  n          mae         rmse  mape_pct  coverage  mean_interval_width  calibration_n
+all test            last month 64  8311.984375 14689.915114  1.657931  0.781250         17712.257363             48
+all test             last year 64 34848.281250 45543.521189  6.454133  0.531250         55877.339324             48
+all test recent 12-month drift 64  8707.564114 15225.596648  1.736670  0.703125         15413.485471             48
+all test          ridge growth 64  8936.635598 15780.860856  1.808557  0.656250         12693.089892             48
+ scenario                    policy   n  mean_cost  mean_oracle_regret  mean_shortage  mean_order
+      0.5   empirical expected cost 480 106.853125           11.732292      13.652083   16.718750
+      0.5 minimax normalized regret 480 106.765625           11.644792      13.925000   16.402083
+      0.5            point forecast 480 108.444792           13.323958      16.250000   12.254167
+      0.5         validation buffer 480 108.696875           13.576042      13.320833   16.937500
+      1.0   empirical expected cost 480 152.475000           17.150000      13.652083   16.718750
+      1.0 minimax normalized regret 480 152.947917           17.622917      13.925000   16.402083
+      1.0            point forecast 480 165.452083           30.127083      16.250000   12.254167
+      1.0         validation buffer 480 155.329167           20.004167      13.320833   16.937500
+      2.0   empirical expected cost 480 243.718750           29.714583      13.652083   16.718750
+      2.0 minimax normalized regret 480 245.312500           31.308333      13.925000   16.402083
+      2.0            point forecast 480 279.466667           65.462500      16.250000   12.254167
+      2.0         validation buffer 480 248.593750           34.589583      13.320833   16.937500
+ scenario  cost_reduction      p025      p975  groups
+      0.5        0.087500 -0.203280  0.385264      20
+      1.0       -0.472917 -0.837506 -0.086824      20
+      2.0       -1.593750 -2.313622 -0.877151      20
+                           case  hash_chain_valid  signature_verification  expected
+                      unchanged              True                    True      True
+                 edited payload             False                   False     False
+          all hashes recomputed              True                   False     False
+                      truncated              True                   False     False
+                      reordered             False                   False     False
+              wrong trusted key              True                   False     False
+            modified checkpoint              True                   False     False
+             wrong log identity              True                   False     False
+    new unanchored append exact              True                   False     False
+             append prefix-only              True                    True      True
+trusted signing key compromised              True                    True      True

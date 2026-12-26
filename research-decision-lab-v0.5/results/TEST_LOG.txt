@@ -1,0 +1,13 @@
+test_anchor_tampering (test_lab.TestLab.test_anchor_tampering) ... ok
+test_audit_variants (test_lab.TestLab.test_audit_variants) ... ok
+test_forecast_invalid (test_lab.TestLab.test_forecast_invalid) ... ok
+test_forecast_positive (test_lab.TestLab.test_forecast_positive) ... ok
+test_ingest_provenance (test_lab.TestLab.test_ingest_provenance) ... ok
+test_inventory_api (test_lab.TestLab.test_inventory_api) ... ok
+test_inventory_holdout (test_lab.TestLab.test_inventory_holdout) ... ok
+test_local_http (test_lab.TestLab.test_local_http) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.456s
+
+OK

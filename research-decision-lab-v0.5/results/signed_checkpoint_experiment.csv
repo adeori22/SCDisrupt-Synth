@@ -1,0 +1,12 @@
+case,hash_chain_valid,signature_verification,expected
+unchanged,True,True,True
+edited payload,False,False,False
+all hashes recomputed,True,False,False
+truncated,True,False,False
+reordered,False,False,False
+wrong trusted key,True,False,False
+modified checkpoint,True,False,False
+wrong log identity,True,False,False
+new unanchored append exact,True,False,False
+append prefix-only,True,True,True
+trusted signing key compromised,True,True,True

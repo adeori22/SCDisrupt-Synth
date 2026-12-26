@@ -1,0 +1,8 @@
+# Relationship to prior work and independent evaluation plan
+Existing methods are acknowledged rather than represented as inventions:
+- Forecasting: Hyndman and Athanasopoulos, Forecasting: Principles and Practice, 3rd ed., time-series cross-validation: https://otexts.com/fpp3/tscv.html. Rolling-origin evaluation and persistence baselines are established approaches.
+- Inventory: one-period inventory cost optimization and minimax regret are established decision methods. This lab tests a specific integration on a fictional benchmark, not a novel theorem. A systematic peer-reviewed inventory literature comparison and additional methods (e.g., conditional quantiles, distributionally robust alternatives) remain necessary.
+- Signatures: RFC 8032, https://www.rfc-editor.org/rfc/rfc8032 ; transparency logs and signed checkpoints have established precedents, e.g. RFC 9162 https://www.rfc-editor.org/rfc/rfc9162. The lab is neither implementation of RFC 9162 nor novel signature design.
+- Existing supply-chain and governance manuscripts may motivate these experiments, but code here is a separate exploratory implementation and must not be described as reproducing the original paper algorithms, results or COAIGF rules. Map precise contributions only after author/rights verification.
+
+Independent reviewer tasks: replicate at pinned commit, assess closest existing methods, confirm what differs substantively, propose fresh holdout and stronger baselines, report failures. For a teaching or industry pilot, record actual version, scope, permission, evaluation and independently corroborated findings. Do not claim use or endorsement from a planned pilot.
