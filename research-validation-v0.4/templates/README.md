@@ -1,0 +1,2 @@
+# Record templates
+These forms are deliberately blank. Keep filled records containing personal information, affiliations, correspondence, private citations, confidential data, or an immigration-related purpose outside Git. Share only appropriately redacted, permissioned public evidence. A request, a promise to review, a review completed, a pilot and an adoption are different statuses. Do not promote one into another without actual documentation.
