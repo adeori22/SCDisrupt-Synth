@@ -1,0 +1,6 @@
+model,baseline,mae_reduction,p025,p975,block_days
+28-day mean,last week,209.782220,33.770788,397.995395,14
+gradient boosting,last week,-1549.663352,-2112.504343,-943.135510,14
+last week,last week,0.000000,0.000000,0.000000,14
+ridge,last week,-1214.336818,-1782.436559,-606.147466,14
+yesterday,last week,289.711957,68.793886,537.533424,14

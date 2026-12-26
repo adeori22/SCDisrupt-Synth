@@ -1,0 +1,11 @@
+case,verified,expected
+original quorum,True,True
+two of four insufficient,False,False
+duplicate witness,False,False
+receipt for other checkpoint,False,False
+unknown witness,False,False
+compromised primary plus one colluding witness,False,False
+compromised primary plus two colluding witnesses,True,True
+legitimate append,True,True
+old valid certificate without freshness requirement,True,True
+honest witnesses reject conflicting history,True,True
