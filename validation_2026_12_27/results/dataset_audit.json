@@ -1,0 +1,22 @@
+{
+  "git_blob_sha1": "901dc59e8bd46aaa87716190696172e057458065",
+  "sha256": "7a5023d28a77086058003b6d3c4e964d5e436d4158fadd4623a9c0ce05e484c3",
+  "rows": 2400,
+  "windows": 600,
+  "sources": [
+    "financial_report",
+    "news",
+    "social_media",
+    "supplier_communication"
+  ],
+  "split_counts": {
+    "test": 84,
+    "train": 455,
+    "validation": 61
+  },
+  "test_positive_windows": 14,
+  "normalized_test_template_overlap": 0.9821428571428571,
+  "unique_train_templates": 113,
+  "unique_test_templates": 54,
+  "interpretation": "Original synthetic dataset, reused holdout; high template overlap and generated scores can encode labels. No independent generalization or reproduction of SupplyBERT."
+}
