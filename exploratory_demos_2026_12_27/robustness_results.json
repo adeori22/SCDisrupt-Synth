@@ -1,0 +1,145 @@
+{
+  "artifact": "Exploratory AI-assisted synthetic robustness diagnostic, 2026-12-27",
+  "governance": {
+    "cases": 5832,
+    "majorityApproves": 1512,
+    "eligible": 396,
+    "held": 1116,
+    "notEligible": 4320,
+    "correlatedMajority": 456
+  },
+  "inventory": {
+    "assumptions": {
+      "mean": 100,
+      "spread": 60,
+      "stock": 30,
+      "capacity": 150,
+      "purchase": 2,
+      "holding": 1,
+      "shortage": 8
+    },
+    "scenarios": [
+      {
+        "name": "matched",
+        "meanBaseline": {
+          "order": 70,
+          "expectedCost": 229.99099999999999,
+          "fillRate": 0.90001
+        },
+        "fixedModel": {
+          "order": 81,
+          "expectedCost": 222.0131,
+          "fillRate": 0.945541
+        },
+        "oracleHindsight": {
+          "order": 81,
+          "expectedCost": 222.0131,
+          "fillRate": 0.945541
+        },
+        "modelVsBaselineCostDifference": -7.977899999999977,
+        "modelRegret": 0
+      },
+      {
+        "name": "high_demand",
+        "meanBaseline": {
+          "order": 70,
+          "expectedCost": 357.8596,
+          "fillRate": 0.7841248000000001
+        },
+        "fixedModel": {
+          "order": 81,
+          "expectedCost": 314.54949999999997,
+          "fillRate": 0.8519559999999999
+        },
+        "oracleHindsight": {
+          "order": 106,
+          "expectedCost": 272.0131,
+          "fillRate": 0.9564328
+        },
+        "modelVsBaselineCostDifference": -43.310100000000034,
+        "modelRegret": 42.53639999999996
+      },
+      {
+        "name": "low_demand",
+        "meanBaseline": {
+          "order": 70,
+          "expectedCost": 181.507,
+          "fillRate": 0.9888769230769231
+        },
+        "fixedModel": {
+          "order": 81,
+          "expectedCost": 209.1412,
+          "fillRate": 0.9980492307692308
+        },
+        "oracleHindsight": {
+          "order": 46,
+          "expectedCost": 152.0131,
+          "fillRate": 0.916216923076923
+        },
+        "modelVsBaselineCostDifference": 27.634199999999993,
+        "modelRegret": 57.12809999999999
+      },
+      {
+        "name": "wider_spread",
+        "meanBaseline": {
+          "order": 70,
+          "expectedCost": 304.98609999999996,
+          "fillRate": 0.8166925795759614
+        },
+        "fixedModel": {
+          "order": 81,
+          "expectedCost": 293.27049999999997,
+          "fillRate": 0.8663693764404161
+        },
+        "oracleHindsight": {
+          "order": 90,
+          "expectedCost": 290.35720000000003,
+          "fillRate": 0.8996015577741228
+        },
+        "modelVsBaselineCostDifference": -11.715599999999995,
+        "modelRegret": 2.9132999999999356
+      },
+      {
+        "name": "rare_surge",
+        "meanBaseline": {
+          "order": 70,
+          "expectedCost": 308.991,
+          "fillRate": 0.8198288288288288
+        },
+        "fixedModel": {
+          "order": 81,
+          "expectedCost": 295.2108,
+          "fillRate": 0.8666558558558559
+        },
+        "oracleHindsight": {
+          "order": 87,
+          "expectedCost": 293.5089,
+          "fillRate": 0.8863774774774775
+        },
+        "modelVsBaselineCostDifference": -13.78019999999998,
+        "modelRegret": 1.7019000000000233
+      },
+      {
+        "name": "intermittent",
+        "meanBaseline": {
+          "order": 70,
+          "expectedCost": 232.9973,
+          "fillRate": 0.9000042857142857
+        },
+        "fixedModel": {
+          "order": 81,
+          "expectedCost": 237.3116,
+          "fillRate": 0.9455371428571429
+        },
+        "oracleHindsight": {
+          "order": 71,
+          "expectedCost": 232.8995,
+          "fillRate": 0.9049214285714285
+        },
+        "modelVsBaselineCostDifference": 4.314300000000003,
+        "modelRegret": 4.4121000000000095
+      }
+    ]
+  },
+  "limitations": "Exhaustive finite rule verification, not security assurance. Demand distributions are fictional. Oracle is hindsight lower bound, not deployable. No evidence of research novelty or real field adoption."
+}
