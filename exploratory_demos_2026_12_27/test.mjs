@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {inventory,governance} from './dist/engine.mjs';
+const input={mean:100,spread:60,stock:30,capacity:150,purchase:2,holding:1,shortage:8};
+const r=inventory(input);
+assert(r.best.cost<=r.baseline.cost);assert(r.best.q<=150);assert(r.best.fill>=0&&r.best.fill<=1);assert.deepEqual(r,inventory(input));
+assert.equal(inventory({...input,spread:0,stock:100}).best.q,0);
+assert.equal(inventory({...input,capacity:0}).best.q,0);
+assert.equal(inventory({...input,mean:0,spread:0,stock:0}).best.fill,1);
+assert.throws(()=>inventory({...input,capacity:-1}));
+const g={votes:['approve','approve','reject'],groups:['A','A','C'],verified:true,highRisk:true,human:false};
+assert.equal(governance(g).status,'Hold for review');assert.equal(governance(g).majority,'Approve');
+assert.equal(governance({...g,groups:['A','B','C'],human:true}).status,'Eligible for simulated approval');
+assert.equal(governance({...g,groups:['A','B','C'],human:true,verified:false}).status,'Hold for review');
+assert.equal(governance({...g,groups:['A','B','C'],highRisk:false}).status,'Eligible for simulated approval');
+assert.equal(governance({...g,votes:['reject','reject','approve']}).status,'Not eligible');
+console.log('14 assertions passed; default scenario:',JSON.stringify(r));
