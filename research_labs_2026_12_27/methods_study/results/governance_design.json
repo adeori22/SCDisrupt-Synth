@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019
+  ],
+  "n_per_seed": 600,
+  "spoof_conditions": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "budgets": [
+    0.1,
+    0.3
+  ],
+  "resolutions": [
+    0.5,
+    0.9
+  ],
+  "policies": [
+    "majority",
+    "unanimity",
+    "evidence_aware",
+    "random_audit",
+    "risk_priority_audit"
+  ],
+  "scenario_case_records": 36000,
+  "policy_case_evaluations": 720000,
+  "common_random_numbers": true,
+  "scope": "One fixed high-correlation regime; synthetic idealized checks, not security proof. Unresolved checks defer. Repeated seeds across conditions paired; intervals exploratory, no multiplicity adjustment."
+}
