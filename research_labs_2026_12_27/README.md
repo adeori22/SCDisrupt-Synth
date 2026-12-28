@@ -33,3 +33,6 @@ Classical decision rules and the NIST AI RMF 1.0 [MEASURE and GOVERN](https://nv
 
 ## Educational use
 The two notebooks demonstrate method evaluation with synthetic examples and reproducible parameters. See review protocol for neutral evaluation questions, without attribution to any university or industry reviewer. 
+
+## Robustness extension (0.2)
+See [new cost and governance sensitivity experiments](robustness/README.md): 22 tests and deterministic checksum verification. Generated seed-level files are reproduced locally; result summaries and checksum manifest are committed. This is AI-assisted contemporary exploratory work, not historical paper replication.
