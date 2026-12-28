@@ -1,0 +1,81 @@
+{
+  "windows": 600,
+  "source_rows": 2400,
+  "normalized_templates": 121,
+  "components": 10,
+  "component_details": [
+    {
+      "windows": 480,
+      "positive": 0,
+      "categories": [
+        "none"
+      ]
+    },
+    {
+      "windows": 20,
+      "positive": 20,
+      "categories": [
+        "geopolitical"
+      ]
+    },
+    {
+      "windows": 18,
+      "positive": 18,
+      "categories": [
+        "regulatory_policy"
+      ]
+    },
+    {
+      "windows": 14,
+      "positive": 14,
+      "categories": [
+        "supplier_failure"
+      ]
+    },
+    {
+      "windows": 14,
+      "positive": 14,
+      "categories": [
+        "logistics_transport"
+      ]
+    },
+    {
+      "windows": 14,
+      "positive": 14,
+      "categories": [
+        "labor_disruption"
+      ]
+    },
+    {
+      "windows": 11,
+      "positive": 11,
+      "categories": [
+        "cyber_incident"
+      ]
+    },
+    {
+      "windows": 10,
+      "positive": 10,
+      "categories": [
+        "natural_disaster"
+      ]
+    },
+    {
+      "windows": 10,
+      "positive": 10,
+      "categories": [
+        "quality_recall"
+      ]
+    },
+    {
+      "windows": 9,
+      "positive": 9,
+      "categories": [
+        "demand_shock"
+      ]
+    }
+  ],
+  "all_negative_one_component": true,
+  "sha256": "7a5023d28a77086058003b6d3c4e964d5e436d4158fadd4623a9c0ce05e484c3",
+  "interpretation": "Strict template-disjoint supervised train/test with both classes in both sets is impossible on this snapshot; category holdout shares negative templates. Scores are synthetic inputs; possible generator shortcut. No real events assessed."
+}
