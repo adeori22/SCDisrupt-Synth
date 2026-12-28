@@ -1,0 +1,8 @@
+policy,depth,accepted_transitions,commit_traces,violating_commit_traces
+strict,7,3389,149,0
+ignore_epoch,7,3429,189,40
+ignore_revoke,7,3454,214,65
+ignore_challenge,7,3568,328,179
+allow_self_approve,7,13941,614,175
+allow_self_resolve,7,8984,385,135
+allow_no_approval,7,3485,245,96
