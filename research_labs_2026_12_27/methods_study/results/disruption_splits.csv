@@ -1,0 +1,12 @@
+split,train_windows,test_windows,test_positives,test_negatives,shared_templates,test_source_rows_seen_fraction,test_windows_any_seen_fraction
+provided_split,516,84,14,70,52,0.9910714285714286,1.0
+chronological_80_20,480,120,23,97,59,0.9895833333333334,1.0
+leave_positive_category_cyber_incident,469,131,11,120,8,0.916030534351145,0.916030534351145
+leave_positive_category_demand_shock,471,129,9,120,8,0.9302325581395349,0.9302325581395349
+leave_positive_category_geopolitical,460,140,20,120,8,0.8571428571428571,0.8571428571428571
+leave_positive_category_labor_disruption,466,134,14,120,8,0.8955223880597015,0.8955223880597015
+leave_positive_category_logistics_transport,466,134,14,120,8,0.8955223880597015,0.8955223880597015
+leave_positive_category_natural_disaster,470,130,10,120,8,0.9230769230769231,0.9230769230769231
+leave_positive_category_quality_recall,470,130,10,120,8,0.9230769230769231,0.9230769230769231
+leave_positive_category_regulatory_policy,462,138,18,120,8,0.8695652173913043,0.8695652173913043
+leave_positive_category_supplier_failure,466,134,14,120,8,0.8955223880597015,0.8955223880597015
