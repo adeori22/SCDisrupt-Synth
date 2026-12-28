@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "decision-research-supplychain-lab"
+version = "0.1.0"
+description = "Exploratory reproducible inventory and forecasting benchmark"
+requires-python = ">=3.10"
+dependencies = []
+[tool.setuptools.packages.find]
+where = ["src"]
