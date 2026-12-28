@@ -1,0 +1,198 @@
+[
+  {
+    "policy": "strict",
+    "depth": 7,
+    "accepted_transitions": 3389,
+    "commit_traces": 149,
+    "violating_commit_traces": 0,
+    "violation_reasons": {},
+    "first_counterexample": null,
+    "nonterminal_prefixes_by_depth": [
+      2,
+      5,
+      17,
+      56,
+      194,
+      672,
+      2294
+    ]
+  },
+  {
+    "policy": "ignore_epoch",
+    "depth": 7,
+    "accepted_transitions": 3429,
+    "commit_traces": 189,
+    "violating_commit_traces": 40,
+    "violation_reasons": {
+      "no_current_independent_approval": 40
+    },
+    "first_counterexample": {
+      "trace": [
+        "request",
+        "approve_independent",
+        "rotate",
+        "commit"
+      ],
+      "violations": [
+        "no_current_independent_approval"
+      ]
+    },
+    "nonterminal_prefixes_by_depth": [
+      2,
+      5,
+      17,
+      56,
+      194,
+      672,
+      2294
+    ]
+  },
+  {
+    "policy": "ignore_revoke",
+    "depth": 7,
+    "accepted_transitions": 3454,
+    "commit_traces": 214,
+    "violating_commit_traces": 65,
+    "violation_reasons": {
+      "revoked": 65
+    },
+    "first_counterexample": {
+      "trace": [
+        "request",
+        "approve_independent",
+        "revoke",
+        "commit"
+      ],
+      "violations": [
+        "revoked"
+      ]
+    },
+    "nonterminal_prefixes_by_depth": [
+      2,
+      5,
+      17,
+      56,
+      194,
+      672,
+      2294
+    ]
+  },
+  {
+    "policy": "ignore_challenge",
+    "depth": 7,
+    "accepted_transitions": 3568,
+    "commit_traces": 328,
+    "violating_commit_traces": 179,
+    "violation_reasons": {
+      "unresolved_challenge": 179
+    },
+    "first_counterexample": {
+      "trace": [
+        "request",
+        "approve_independent",
+        "challenge",
+        "commit"
+      ],
+      "violations": [
+        "unresolved_challenge"
+      ]
+    },
+    "nonterminal_prefixes_by_depth": [
+      2,
+      5,
+      17,
+      56,
+      194,
+      672,
+      2294
+    ]
+  },
+  {
+    "policy": "allow_self_approve",
+    "depth": 7,
+    "accepted_transitions": 13941,
+    "commit_traces": 614,
+    "violating_commit_traces": 175,
+    "violation_reasons": {
+      "no_current_independent_approval": 175
+    },
+    "first_counterexample": {
+      "trace": [
+        "request",
+        "approve_self",
+        "commit"
+      ],
+      "violations": [
+        "no_current_independent_approval"
+      ]
+    },
+    "nonterminal_prefixes_by_depth": [
+      2,
+      6,
+      27,
+      118,
+      521,
+      2320,
+      10333
+    ]
+  },
+  {
+    "policy": "allow_self_resolve",
+    "depth": 7,
+    "accepted_transitions": 8984,
+    "commit_traces": 385,
+    "violating_commit_traces": 135,
+    "violation_reasons": {
+      "unresolved_challenge": 135
+    },
+    "first_counterexample": {
+      "trace": [
+        "request",
+        "approve_independent",
+        "challenge",
+        "resolve_self",
+        "commit"
+      ],
+      "violations": [
+        "unresolved_challenge"
+      ]
+    },
+    "nonterminal_prefixes_by_depth": [
+      2,
+      5,
+      18,
+      71,
+      320,
+      1473,
+      6710
+    ]
+  },
+  {
+    "policy": "allow_no_approval",
+    "depth": 7,
+    "accepted_transitions": 3485,
+    "commit_traces": 245,
+    "violating_commit_traces": 96,
+    "violation_reasons": {
+      "no_current_independent_approval": 96
+    },
+    "first_counterexample": {
+      "trace": [
+        "request",
+        "commit"
+      ],
+      "violations": [
+        "no_current_independent_approval"
+      ]
+    },
+    "nonterminal_prefixes_by_depth": [
+      2,
+      5,
+      17,
+      56,
+      194,
+      672,
+      2294
+    ]
+  }
+]
