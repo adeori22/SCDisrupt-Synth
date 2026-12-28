@@ -1,0 +1,41 @@
+{
+  "python": "3.12.16",
+  "synthetic_seeds": 30,
+  "supplychain_scenarios": [
+    "stable",
+    "seasonal",
+    "level_shift",
+    "intermittent",
+    "rare_surge",
+    "volatile"
+  ],
+  "governance_scenarios": [
+    "independent",
+    "correlated",
+    "provenance_error",
+    "review_error",
+    "high_risk",
+    "distribution_shift"
+  ],
+  "governance_cases": 90000,
+  "historical_datasets": [
+    {
+      "dataset": "AirPassengers",
+      "observations": 144,
+      "train_periods": 108,
+      "test_periods": 36,
+      "git_blob": "ebb4c40463f510a3fda99b1e2648d70ad95079b4",
+      "sha256": "bdb98adbd418a6de6842a742e0602f363c3b841c26677e7e61a1e055e9509bd8"
+    },
+    {
+      "dataset": "UKgas",
+      "observations": 108,
+      "train_periods": 80,
+      "test_periods": 28,
+      "git_blob": "968d4e1f4d16f2ed659f5ce666d74533f050102d",
+      "sha256": "69ec013fbeeaf956a42603aaf8f68d943a3aab5f90b6ed89c5de2ed02eba59ff"
+    }
+  ],
+  "loss": "fictional overage 1, underage 4; not measured business cost",
+  "limitations": "historical observations are demand proxies, not operational stock levels; simulated governance cases do not verify actual blockchain security; no causal or novelty claim"
+}
