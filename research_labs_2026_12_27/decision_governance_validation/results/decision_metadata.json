@@ -1,0 +1,12 @@
+{
+  "sha256": "636dcecd76d082e05faf8668677f0419df206de160c1134dbc69bbf8b2d6c103",
+  "months": 419,
+  "date_range": [
+    "1992-01-01",
+    "2026-11-01"
+  ],
+  "evaluated_targets": 119,
+  "policy_target_ratio_rows": 1785,
+  "numpy": "2.3.5",
+  "scope": "revised aggregate retail revenue, hypothetical asymmetric loss, exploratory retrospective analysis, not realized costs"
+}
