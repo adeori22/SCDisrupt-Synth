@@ -1,0 +1,25 @@
+name: Research labs reproducibility
+on:
+  push:
+    branches: [research-labs-2026-12-27]
+    paths:
+      - 'research_labs_2026_12_27/**'
+      - '.github/workflows/research-labs-reproducibility.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research_labs_2026_12_27
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python robustness/run.py --out robustness/reproduced
+      - run: python robustness/verify.py robustness/reproduced
