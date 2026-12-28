@@ -1,0 +1,13 @@
+{
+  "source": "U.S. Census Bureau via FRED RSAFS; seasonally adjusted, nominal million USD",
+  "source_url": "https://fred.stlouisfed.org/data/RSAFS",
+  "source_update": "2026-12-16",
+  "retrieved": "2026-12-27 Pacific",
+  "start": "1992-01-01",
+  "end": "2026-11-01",
+  "n": 419,
+  "input_sha256": "636dcecd76d082e05faf8668677f0419df206de160c1134dbc69bbf8b2d6c103",
+  "numpy": "2.3.5",
+  "test_target_months": 119,
+  "scope": "Retrospective using revised series; not vintage data or original paper replication; no actual operational decision outcomes."
+}
